@@ -2,7 +2,7 @@
 
 A Hebrew (RTL), mobile-first promotional site for a driving instructor, built with Claude.
 It's hosted for now on GitHub Pages. Details come from the school's Dapei Zahav listing: services, areas, address, hours and links.
-Photos still to add: put them in `images/` and reference them from `index.html`.
+Photos live in `images/` (car, roof sign, logo). Contact email: oded410@gmail.com.
 
 ## Files
 
