@@ -1,18 +1,18 @@
-# VOLTA – demo smart-gym product page
+# AZURO – demo sunglasses product page
 
 A Hebrew (RTL), mobile-first product landing page built with Claude. Its layout follows a typical
-Shopify product page. VOLTA is a made-up brand, and every price and spec here is a sample.
+Shopify product page. AZURO is a made-up brand, and every price and spec here is a sample.
 
 ## What's inside
 
 - `index.html` – one self-contained page (HTML + CSS + JS, no build step)
-  - launch-sale bar with a live countdown
+  - Black Friday bar with a live countdown
   - sticky header with a cart counter
-  - swipeable product gallery with thumbnails (drawn SVG, no photos needed)
-  - kit selector that updates the price, savings and the 18-payment monthly amount
+  - swipeable gallery over a sky-and-sea scene (drawn SVG, no photos needed)
+  - frame colour swatches and lens options that recolour the glasses live and update the price
   - cart drawer (add/remove, total, checkout placeholder)
-  - key-numbers strip, resistance modes, who-it's-for cards
-  - specs table, FAQ accordion, a reviews section waiting for real reviews
+  - key-numbers band, lens technology, use cases
+  - size diagram, specs table, FAQ accordion, a reviews section waiting for real reviews
   - footer with newsletter signup, floating chat button with quick topics
   - light and dark mode
 
