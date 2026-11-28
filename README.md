@@ -1,28 +1,21 @@
-# AZURO – demo sunglasses product page
+# נהיגה עם רון – driving instructor website
 
-A Hebrew (RTL), mobile-first product landing page built with Claude. Its layout follows a typical
-Shopify product page. AZURO is a made-up brand, and every price and spec here is a sample.
+A Hebrew (RTL), mobile-first promotional site for a driving instructor, built with Claude.
+It's hosted for now on GitHub Pages. Instructor details, prices and the phone number are samples
+until they're replaced with the real ones from the Facebook page.
 
-## What's inside
+## Files
 
-- `index.html` – one self-contained page (HTML + CSS + JS, no build step)
-  - Black Friday bar with a live countdown
-  - sticky header with a cart counter
-  - swipeable gallery over a sky-and-sea scene (drawn SVG, no photos needed)
-  - frame colour swatches and lens options that recolour the glasses live and update the price
-  - cart drawer (add/remove, total, checkout placeholder)
-  - key-numbers band, lens technology, use cases
-  - size diagram, specs table, FAQ accordion, a reviews section waiting for real reviews
-  - footer with newsletter signup, floating chat button with quick topics
-  - light and dark mode
+- `index.html` – the whole site: road-scene hero, steps to a licence, lessons and prices,
+  theory corner with official links, news feed, about, WhatsApp contact form
+- `news.json` – the news feed data. Items marked `"pinned": true` have hand-written summaries.
+- `scripts/update_news.py` – pulls the latest Hebrew headlines (licences, theory, traffic rules,
+  fines, tests) from Google News RSS and rewrites `news.json`. Standard library only.
+- `.github/workflows/news.yml` – runs the script every morning and commits `news.json` if it changed.
+  You can also run it by hand: Actions → Update news feed → Run workflow.
 
-## Run it
+## To customise
 
-Open `index.html` in a browser. Nothing to install.
-
-## Next steps
-
-1. Replace the drawn product with real photos (`assets/`).
-2. Put in your own brand, prices and text.
-3. Turn the sections into a Shopify theme (Liquid sections) so the cart and checkout use real products.
-4. Add a reviews app and a WhatsApp link for the chat button.
+- WhatsApp number: `PHONE` in `index.html` (international format, no `+`).
+- Name, texts, prices: the HTML and the `lessons` list in `index.html`.
+- News topics: `QUERIES` in `scripts/update_news.py`.

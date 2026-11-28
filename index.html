@@ -3,305 +3,273 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AZURO משקפי שמש</title>
+<title>נהיגה עם רון</title>
+<meta name="description" content="שיעורי נהיגה, הכנה לטסט, קישורים ללימוד תאוריה וחדשות תעבורה עדכניות.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: bright, relaxed summer boutique; short Hebrew lines, calm confidence
-   IDEA: a seaside display window - the glasses float over sky and sea, lenses reflect the horizon
-   PICTURE: drawn frames that recolour live with the chosen frame and lens, four views in a swipe gallery
-   COLOUR and TYPE: cobalt and deep sea blue fields on ice white, one coral accent; Rubik titles, Heebo body
-   LAYOUT: bar, header, horizon stage + buy box, figures band, lens tech, uses, size guide + FAQ, reviews, footer */
+/* VOICE: warm, calm, encouraging teacher; plain Hebrew, short sentences
+   IDEA: the page is a road - Israeli road-sign blue panels, lane markings, a learner car heading to "רישיון"
+   PICTURE: drawn road scene with the learner car, moving lane dashes, a blue direction sign
+   COLOUR and TYPE: white ground, road-sign blue dominant, asphalt grey support, stop-sign red accent; Rubik + Heebo
+   LAYOUT: header, hero scene, road to licence, lessons, theory corner + links, news feed, about, contact, footer */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0a1530);--ink:light-dark(#0a1f4d,#e8f0ff);--mute:light-dark(#4d5f86,#9fb2d9);
---panel:light-dark(#eef5ff,#12224a);--line:light-dark(#d6e3fa,#22366a);--deep:#0a1f4d;
---blue:#1747d6;--acc:#ff6b5a;--frame:#14161c;--l1:#2b3440;--l2:#5d6b7c}
+--bg:light-dark(#ffffff,#0e1420);--ink:light-dark(#101a2c,#e9eef8);--mute:light-dark(#55627a,#9eabc4);
+--panel:light-dark(#f1f5fc,#172033);--line:light-dark(#dbe3f0,#26324a);
+--sign:#0b5bd3;--sign-d:#0846a6;--road:#2b3038;--red:#e0262f;--lane:#ffd23a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Heebo,Arial,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
 h1,h2,h3{font-family:Rubik,Heebo,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
-h1{font-size:clamp(32px,4.4vw,48px);font-weight:800}h2{font-size:clamp(28px,3.4vw,40px);font-weight:700;margin-bottom:24px}
+h1{font-size:clamp(34px,4.8vw,52px);font-weight:800}h2{font-size:clamp(28px,3.4vw,40px);font-weight:700;margin-bottom:10px}
 h3{font-size:19px;font-weight:700}
+.sub{color:var(--mute);margin:0 0 26px;max-width:62ch;font-size:17px}
 a{color:inherit}button{font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.bar{background:var(--blue);color:#fff;text-align:center;padding:8px 16px;font-weight:500;font-size:15px}
-.bar b{font-variant-numeric:tabular-nums;white-space:nowrap;color:#ffd9d4}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:1240px;margin:0 auto}
-.logo{font:800 26px Rubik;letter-spacing:.06em;text-decoration:none;color:var(--blue)}.logo i{color:var(--acc);font-style:normal}
-:root[data-theme=dark] .logo{color:#7fa8ff}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{color:#7fa8ff}}
-nav{display:flex;gap:20px;flex-wrap:wrap;margin-inline-start:auto}nav a{text-decoration:none;color:var(--mute);font-weight:500}nav a:hover{color:var(--ink)}
-.cartbtn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--panel);color:var(--ink);display:flex;align-items:center;gap:8px}
-.cartbtn span{background:var(--acc);color:#fff;border-radius:11px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px;font-weight:700}
-@media(max-width:760px){nav{display:none}.cartbtn{margin-inline-start:auto}}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.hd{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px Rubik;text-decoration:none}
+.logo .l{width:38px;height:38px;border-radius:8px;background:#fff;border:3px solid var(--red);color:var(--red);display:grid;place-items:center;font:800 22px Rubik}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-inline-start:auto}nav a{text-decoration:none;color:var(--mute);font-weight:500}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;border:0;background:var(--sign);color:#fff;font:700 17px Rubik;text-decoration:none;transition:background .15s}
+.btn:hover{background:var(--sign-d)}.btn.wa{background:#1fae54}.btn.wa:hover{background:#178d43}
+.btn.out{background:none;color:var(--ink);border:2px solid var(--line)}
+.hd .btn{min-height:44px;padding:0 16px;font-size:15px}
+@media(max-width:820px){nav{display:none}.hd .btn{margin-inline-start:auto}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
-.gal{position:relative}
-.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:28px;background:linear-gradient(#cfe4ff 0%,#9cc6ff 52%,#1747d6 52%,#0a1f4d 100%);scrollbar-width:none;box-shadow:0 20px 50px -20px #1747d680}
-.track::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:1/1;display:grid;place-items:center;position:relative;margin:0}
-.slide svg{width:100%;height:100%}
-.slide figcaption{position:absolute;bottom:14px;inset-inline-start:16px;font-size:14px;color:#fff;background:#0a1f4d99;backdrop-filter:blur(6px);padding:4px 12px;border-radius:14px}
-.count{position:absolute;top:14px;inset-inline-end:14px;background:#0a1f4d;color:#fff;font-size:13px;padding:4px 10px;border-radius:12px;font-variant-numeric:tabular-nums}
-.arrows{position:absolute;top:calc(50% - 50px);inset-inline:10px;display:flex;justify-content:space-between;pointer-events:none}
-.arrows button{pointer-events:auto;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#0a1f4d;box-shadow:0 2px 10px #0003;font-size:20px}
-.thumbs{display:flex;gap:10px;margin-top:12px}
-.thumbs button{flex:1;aspect-ratio:1/1;max-width:88px;border-radius:16px;border:2px solid transparent;background:linear-gradient(#cfe4ff 52%,#1747d6 52%);padding:0;overflow:hidden}
-.thumbs button[aria-current=true]{border-color:var(--acc)}.thumbs svg{width:100%;height:100%}
-.buy .tag{display:inline-block;background:var(--panel);color:var(--blue);font-weight:700;font-size:14px;padding:3px 12px;border-radius:12px;margin-bottom:12px}
-.lead{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
-.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.price strong{font:800 clamp(34px,4vw,44px) Rubik;white-space:nowrap}
-.price s{color:var(--mute);white-space:nowrap}.save{color:var(--acc);font-weight:700;white-space:nowrap}
-.pay{color:var(--mute);margin:4px 0 20px}.pay b{color:var(--ink);white-space:nowrap}
-.lbl{font-weight:700;margin:0 0 10px}.lbl span{color:var(--mute);font-weight:400}
-.sw{display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap}
-.sw button{width:48px;height:48px;border-radius:50%;border:3px solid var(--bg);box-shadow:0 0 0 2px var(--line)}
-.sw button[aria-checked=true]{box-shadow:0 0 0 3px var(--blue)}
-.lens{display:grid;gap:10px;margin-bottom:18px}
-.opt{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:2px 12px;align-items:center;text-align:start;padding:12px 16px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
-.opt[aria-checked=true]{border-color:var(--blue);background:var(--panel)}
-.opt .dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--line);grid-row:span 2}
-.opt[aria-checked=true] .dot{border:6px solid var(--blue)}
-.opt .chip{width:34px;height:22px;border-radius:11px 11px 14px 14px;grid-row:span 2}
-.opt b{font-family:Rubik;font-size:17px}.opt em{font-style:normal;font-weight:700;white-space:nowrap}
-.opt small{grid-column:3/5;color:var(--mute);font-size:14px}
-.pop{background:var(--acc);color:#fff;font-size:12px;padding:1px 8px;border-radius:8px;margin-inline-start:6px;vertical-align:2px}
-.cta{width:100%;min-height:56px;border:0;border-radius:16px;background:var(--blue);color:#fff;font:700 19px Rubik;transition:transform .15s,background .15s}
-.cta:hover{background:#0f37b0}.cta:active{transform:scale(.98)}
-.ghost{width:100%;min-height:48px;margin-top:10px;border-radius:16px;border:1px solid var(--line);background:none;color:var(--ink);font-weight:500}
-.checks{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;font-size:15px}
-.checks li::before{content:"✓";color:var(--blue);font-weight:800;margin-inline-end:8px}
-.sample{font-size:13px;color:var(--mute);margin-top:14px}
-.sea{background:linear-gradient(160deg,#1747d6,#0a1f4d);color:#fff}
-.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;text-align:center}
-.strip b{display:block;font:800 clamp(26px,3vw,36px) Rubik}.strip span{color:#bcd0ff}
-@media(max-width:700px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
-.card{background:var(--panel);border-radius:22px;padding:22px}
-.card svg{width:56px;height:56px;margin-bottom:12px}
-.card p{margin:6px 0 0;color:var(--mute);font-size:15px}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:18px 0;font:700 18px Rubik;display:flex;justify-content:space-between;gap:16px;min-height:44px}
-summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
-details[open] summary::after{content:"–"}
-details>div{padding:0 0 18px;color:var(--mute);max-width:70ch}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
-@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
-.size{width:100%;margin-bottom:18px}
-table{width:100%;border-collapse:collapse}td{padding:10px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:end;font-weight:500;white-space:nowrap}
-.empty{border:2px dashed var(--line);border-radius:22px;padding:32px;text-align:center;color:var(--mute)}
-footer{background:var(--deep);color:#9fb2d9;font-size:15px}
+.hero .sub{margin-top:16px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:28px;color:var(--mute);font-size:15px}
+.facts b{display:block;color:var(--ink);font:800 26px Rubik}
+.scene{border-radius:28px;overflow:hidden;background:linear-gradient(#bfe0ff,#e8f4ff 60%);aspect-ratio:600/420}
+.scene svg{width:100%;height:100%;display:block}
+.dash{animation:drive 1.2s linear infinite}
+@keyframes drive{to{stroke-dashoffset:-80}}
+.sample{font-size:13px;color:var(--mute);margin-top:12px}
+/* road to licence */
+.roadway{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;position:relative;margin-top:12px}
+.roadway::before{content:"";position:absolute;top:34px;inset-inline:6%;height:14px;border-radius:7px;background:var(--road);background-image:repeating-linear-gradient(90deg,var(--lane) 0 22px,transparent 22px 44px);background-size:100% 3px;background-repeat:repeat-x;background-position:0 50%}
+.stop{position:relative;text-align:center}
+.stop .sg{width:82px;height:82px;margin:0 auto 14px;border-radius:18px;background:var(--sign);color:#fff;display:grid;place-items:center;border:4px solid #fff;box-shadow:0 6px 16px -6px #0b5bd380}
+.stop:last-child .sg{background:var(--red);box-shadow:0 6px 16px -6px #e0262f80}
+.stop .sg svg{width:40px;height:40px}
+.stop p{margin:6px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:820px){.roadway{grid-template-columns:minmax(0,1fr);gap:20px}.roadway::before{top:0;bottom:0;inset-inline:auto;inset-inline-start:34px;width:14px;height:auto;background-image:repeating-linear-gradient(180deg,var(--lane) 0 22px,transparent 22px 44px);background-size:3px 100%;background-repeat:repeat-y;background-position:50% 0}
+.stop{display:grid;grid-template-columns:82px minmax(0,1fr);gap:0 16px;text-align:start;align-items:center}.stop .sg{margin:0;grid-row:span 2}.stop p{margin:0}}
+/* lessons */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px}
+.card{background:var(--panel);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.card p{margin:8px 0 0;color:var(--mute);font-size:15px;flex:1}
+.card .pr{font:800 30px Rubik;margin-top:16px;white-space:nowrap}.card .pr small{font:500 15px Heebo;color:var(--mute)}
+.card.hot{background:var(--sign);color:#fff}.card.hot p,.card.hot .pr small{color:#d6e5ff}
+.pill{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;padding:2px 10px;border-radius:10px;background:var(--red);color:#fff;margin-bottom:10px}
+/* theory */
+.theory{background:var(--sign);color:#fff}
+.theory .sub{color:#d6e5ff}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.tfacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tfacts div{background:#ffffff1a;border:2px solid #ffffff40;border-radius:16px;padding:16px}
+.tfacts b{display:block;font:800 32px Rubik}.tfacts span{color:#d6e5ff;font-size:15px}
+.links{display:grid;gap:10px}
+.lk{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 14px;align-items:center;background:#fff;color:#101a2c;border-radius:16px;padding:14px 16px;text-decoration:none;min-height:44px;transition:transform .15s}
+.lk:hover{transform:translateX(-4px)}
+.lk .ic{width:44px;height:44px;border-radius:12px;background:#e8f0ff;display:grid;place-items:center;grid-row:span 2;color:var(--sign);font:800 18px Rubik}
+.lk b{font-family:Rubik}.lk small{color:#55627a;grid-column:2}.lk .go{grid-row:span 2;color:var(--sign);font-size:22px}
+/* news */
+.newshd{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:40px;padding:0 16px;border-radius:20px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:500}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:16px}
+.news{border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.news .meta{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
+.news .tg{background:var(--panel);color:var(--sign);font-weight:700;padding:1px 10px;border-radius:9px}
+.news h3 a{text-decoration:none}.news h3 a:hover{text-decoration:underline;text-decoration-color:var(--red)}
+.news p{margin:0;color:var(--mute);font-size:15px}
+.news .src{margin-top:auto;font-size:14px;color:var(--mute)}
+.more{margin-top:18px}
+.upd{font-size:14px;color:var(--mute)}
+/* about + contact */
+.about{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.ava{width:140px;height:140px;border-radius:50%;background:var(--panel);display:grid;place-items:center}
+@media(max-width:600px){.about{grid-template-columns:minmax(0,1fr)}.ava{width:110px;height:110px}}
+.contact{background:var(--panel)}
+form{display:grid;gap:14px;max-width:560px}
+label{font-weight:500;display:grid;gap:6px}
+input,select{min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;font:16px Heebo}
+.result{display:none;background:var(--bg);border-radius:16px;padding:18px;border:2px solid var(--line)}
+.result.on{display:block}
+footer{background:var(--road);color:#b7c0cf;font-size:15px}
 footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}footer a{display:block;text-decoration:none;padding:3px 0}
-footer .logo{color:#fff}
-.news{display:flex;gap:8px;margin-top:8px}.news input{flex:1;min-height:44px;border-radius:12px;border:1px solid #22366a;background:#12224a;color:#fff;padding:0 12px;font-size:16px}
-.news button{min-height:44px;border:0;border-radius:12px;background:var(--acc);color:#fff;padding:0 16px;font-weight:700}
-.fab{position:fixed;bottom:18px;inset-inline-start:18px;z-index:30;width:60px;height:60px;border-radius:50%;border:0;background:#25d366;color:#fff;box-shadow:0 6px 20px #0004}
+.fab{position:fixed;bottom:18px;inset-inline-start:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#1fae54;color:#fff;box-shadow:0 6px 20px #0004;display:grid;place-items:center}
 .fab svg{width:30px;height:30px}
-.chat{position:fixed;bottom:90px;inset-inline-start:18px;z-index:30;width:min(320px,calc(100vw - 36px));background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 40px #0003;padding:18px;display:none}
-.chat.open{display:block}.chat p{margin:0 0 12px}
-.chat button{display:block;width:100%;text-align:start;min-height:44px;margin-top:8px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 14px}
-.drawer{position:fixed;inset-block:0;inset-inline-end:0;width:min(400px,100vw);background:var(--bg);z-index:50;box-shadow:0 0 40px #0004;padding:22px;display:flex;flex-direction:column;translate:-105% 0;transition:translate .3s}
-.drawer.open{translate:0 0}
-.scrim{position:fixed;inset:0;background:#0a1f4d80;z-index:40;display:none}.scrim.open{display:block}
-.drawer .x{align-self:flex-end;width:44px;height:44px;border:0;background:var(--panel);color:var(--ink);border-radius:50%;font-size:20px}
-.line{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
-.line button{border:0;background:none;color:var(--mute);text-decoration:underline;min-height:44px}
-.total{display:flex;justify-content:space-between;font:700 20px Rubik;margin:18px 0}
-.note{background:var(--panel);border-radius:12px;padding:12px;font-size:14px;color:var(--mute);margin-top:12px;display:none}
-.toast{position:fixed;bottom:24px;left:50%;translate:-50% 0;background:var(--deep);color:#fff;padding:12px 20px;border-radius:14px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none}
-.toast.on{opacity:1}
-.fr,.ln stop{transition:fill .3s,stop-color .3s}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-@media(max-width:600px){.checks{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.dash{animation:none}html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<defs>
-<linearGradient id="lensG" x1="0" y1="0" x2="0" y2="1" class="ln"><stop offset="0" style="stop-color:var(--l1)"/><stop offset="1" style="stop-color:var(--l2)"/></linearGradient>
-<radialGradient id="sun"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".4" stop-color="#fff6d8" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<path id="lensL" d="M64 150C64 126 82 118 120 118L178 120C190 120 194 128 192 142L186 184C182 210 164 224 136 224L108 224C80 224 66 206 65 184Z"/>
-<symbol id="specs" viewBox="0 0 400 300">
-<ellipse cx="200" cy="268" rx="150" ry="10" fill="#000" opacity=".18"/>
-<g>
-<use href="#lensL" fill="url(#lensG)"/>
-<use href="#lensL" fill="url(#lensG)" transform="matrix(-1 0 0 1 400 0)"/>
-<path d="M88 136L120 132L100 200L84 196Z" fill="#fff" opacity=".28"/>
-<path d="M312 136L280 132L300 200L316 196Z" fill="#fff" opacity=".22"/>
-<path d="M70 176H190M210 176H330" stroke="#fff" stroke-width="2" opacity=".35"/>
-<use href="#lensL" fill="none" class="fr" style="stroke:var(--frame)" stroke-width="12"/>
-<use href="#lensL" fill="none" class="fr" style="stroke:var(--frame)" stroke-width="12" transform="matrix(-1 0 0 1 400 0)"/>
-<path d="M58 140C58 120 76 108 120 108L180 110C194 110 200 116 200 124C200 116 206 110 220 110L280 108C324 108 342 120 342 140" fill="none" class="fr" style="stroke:var(--frame)" stroke-width="16" stroke-linecap="round"/>
-<path d="M66 128C80 118 104 116 130 116" stroke="#fff" stroke-width="3" opacity=".35" fill="none" stroke-linecap="round"/>
-<circle cx="70" cy="130" r="3.5" fill="#d9dde5"/><circle cx="330" cy="130" r="3.5" fill="#d9dde5"/>
-</g>
-</symbol>
-</defs>
-</svg>
-
-<div class="bar">בלאק פריידי: 20% הנחה על כל הקולקציה · נגמר בעוד <b id="cd">--</b></div>
 <header><div class="hd">
-<a class="logo" href="#top">AZUR<i>O</i></a>
-<nav aria-label="ראשי"><a href="#tech">העדשות</a><a href="#uses">למה זה מתאים</a><a href="#size">מידות</a><a href="#faq">שאלות נפוצות</a></nav>
-<button class="cartbtn" id="openCart" aria-label="עגלת קניות">עגלה <span id="cc">0</span></button>
+<a class="logo" href="#top"><span class="l">ל</span>נהיגה עם רון</a>
+<nav aria-label="ראשי"><a href="#road">הדרך לרישיון</a><a href="#lessons">שיעורים</a><a href="#theory">תאוריה</a><a href="#news">חדשות</a><a href="#contact">צרו קשר</a></nav>
+<a class="btn" href="#contact">לתיאום שיעור</a>
 </div></header>
 
 <main id="top">
 <section class="band"><div class="wrap hero">
-<div class="gal" id="gal">
-<div class="track" id="track" tabindex="0" aria-label="גלריית מוצר">
-<figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="מבט קדמי"><circle cx="300" cy="90" r="80" fill="url(#sun)"/><path d="M0 220Q100 212 200 220T400 220" stroke="#fff" stroke-opacity=".35" stroke-width="2" fill="none"/><use href="#specs" x="0" y="40" width="400" height="300"/></svg><figcaption>מבט קדמי</figcaption></figure>
-<figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="מבט בזווית"><circle cx="90" cy="80" r="80" fill="url(#sun)"/><g transform="translate(40 60) rotate(-8 200 150) scale(.82 .9)"><path d="M342 136L398 120L400 132L350 152Z" class="fr" style="fill:var(--frame)"/><use href="#specs" width="400" height="300"/></g></svg><figcaption>בזווית, עם ציר מתכת</figcaption></figure>
-<figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="מבט מהצד"><circle cx="300" cy="80" r="70" fill="url(#sun)"/><ellipse cx="200" cy="300" rx="160" ry="9" fill="#000" opacity=".18"/><path d="M60 178L76 150L82 250L64 252Z" style="fill:url(#lensG)"/><path d="M60 150H340C352 150 360 160 358 176L352 214" fill="none" class="fr" style="stroke:var(--frame)" stroke-width="12" stroke-linecap="round"/><rect x="70" y="140" width="22" height="20" rx="5" class="fr" style="fill:var(--frame)"/><circle cx="81" cy="150" r="4" fill="#d9dde5"/><path d="M110 146H300" stroke="#fff" stroke-width="2" opacity=".3"/></svg><figcaption>זרוע מתקפלת, 145 מ״מ</figcaption></figure>
-<figure class="slide"><svg viewBox="0 0 400 400" role="img" aria-label="נרתיק"><circle cx="90" cy="80" r="70" fill="url(#sun)"/><ellipse cx="200" cy="318" rx="150" ry="10" fill="#000" opacity=".2"/><rect x="70" y="190" width="260" height="120" rx="60" fill="#f4f1ea"/><rect x="70" y="190" width="260" height="58" rx="29" fill="#ffffff"/><path d="M80 248H320" stroke="#d8d2c4" stroke-width="2"/><text x="200" y="290" font-family="Rubik" font-weight="800" font-size="22" fill="#1747d6" text-anchor="middle" letter-spacing="3">AZURO</text><path d="M110 196Q200 150 290 196" fill="none" stroke="#ff6b5a" stroke-width="3" opacity=".7"/><use href="#specs" x="90" y="88" width="220" height="165"/></svg><figcaption>נרתיק קשיח ומטלית ניקוי בקופסה</figcaption></figure>
+<div>
+<h1>לומדים לנהוג בביטחון, ועוברים טסט בפעם הראשונה</h1>
+<p class="sub">שיעורים סבלניים על רכב אוטומטי או ידני, איסוף מהבית או מבית הספר, והכנה מסודרת לטסט הפנימי והחיצוני.</p>
+<div class="ctas"><a class="btn wa" id="waHero" href="#contact">דברו איתי בוואטסאפ</a><a class="btn out" href="#theory">ללמוד תאוריה</a></div>
+<div class="facts"><div><b>15+</b>שנות הוראה</div><div><b>אוטומט וידני</b>רכב חדש עם דוושות כפולות</div><div><b>7 ימים</b>שיעורים גם בערב</div></div>
+<p class="sample">פרטים לדוגמה. יוחלפו בפרטים מעמוד הפייסבוק.</p>
 </div>
-<span class="count" id="count">1/4</span>
-<div class="arrows"><button id="prev" aria-label="הקודם">›</button><button id="next" aria-label="הבא">‹</button></div>
-<div class="thumbs" id="thumbs"></div>
+<div class="scene"><svg viewBox="0 0 600 420" role="img" aria-label="מכונית של תלמיד נהיגה בדרך לרישיון">
+<circle cx="110" cy="80" r="44" fill="#fff6c9"/><circle cx="110" cy="80" r="70" fill="#fff6c9" opacity=".35"/>
+<path d="M0 250Q120 190 240 230T480 210T600 225V300H0Z" fill="#9fd49a"/>
+<path d="M0 270Q160 230 320 262T600 250V300H0Z" fill="#7cc27a"/>
+<g fill="#4f9f5a"><circle cx="70" cy="238" r="26"/><circle cx="98" cy="246" r="20"/><circle cx="520" cy="226" r="24"/><circle cx="546" cy="236" r="18"/></g>
+<rect x="66" y="252" width="6" height="24" fill="#6b4e33"/><rect x="518" y="238" width="6" height="24" fill="#6b4e33"/>
+<rect y="292" width="600" height="128" fill="#2b3038"/>
+<rect y="292" width="600" height="6" fill="#d6d9de"/><rect y="414" width="600" height="6" fill="#d6d9de"/>
+<line class="dash" x1="0" y1="356" x2="680" y2="356" stroke="#ffd23a" stroke-width="6" stroke-dasharray="40 40"/>
+<rect x="436" y="140" width="8" height="156" fill="#8b93a1"/>
+<rect x="372" y="96" width="140" height="64" rx="10" fill="#0b5bd3" stroke="#fff" stroke-width="4"/>
+<text x="442" y="138" fill="#fff" font-family="Rubik" font-weight="800" font-size="26" text-anchor="middle">רישיון ←</text>
+<ellipse cx="250" cy="388" rx="150" ry="10" fill="#000" opacity=".35"/>
+<path d="M120 360C120 336 134 326 160 322L196 316L236 282C246 274 258 270 272 270H332C350 270 362 276 372 290L392 318L420 324C440 328 452 340 452 360V370H120Z" fill="#f4f6fa"/>
+<path d="M120 352H452V370H120Z" fill="#d9dee7"/>
+<path d="M206 316L242 286C248 281 256 278 266 278H292V316Z" fill="#9cc8f5"/><path d="M302 278H330C342 278 350 282 358 292L376 316H302Z" fill="#9cc8f5"/>
+<path d="M214 312L240 290" stroke="#fff" stroke-width="4" opacity=".7" stroke-linecap="round"/>
+<rect x="436" y="334" width="14" height="10" rx="3" fill="#ffd23a"/><rect x="122" y="334" width="10" height="10" rx="3" fill="#e0262f"/>
+<rect x="262" y="244" width="40" height="28" rx="5" fill="#fff" stroke="#e0262f" stroke-width="4"/>
+<text x="282" y="266" fill="#e0262f" font-family="Rubik" font-weight="800" font-size="20" text-anchor="middle">ל</text>
+<g><circle cx="190" cy="372" r="26" fill="#1b1e24"/><circle cx="190" cy="372" r="11" fill="#c6ccd6"/><circle cx="390" cy="372" r="26" fill="#1b1e24"/><circle cx="390" cy="372" r="11" fill="#c6ccd6"/></g>
+</svg></div>
+</div></section>
+
+<section class="band" id="road" style="padding-top:0"><div class="wrap">
+<h2>הדרך לרישיון, תחנה אחרי תחנה</h2>
+<p class="sub">ככה זה עובד היום ברכב פרטי (דרגה B). אני מלווה אתכם בכל שלב.</p>
+<div class="roadway" id="stops"></div>
+</div></section>
+
+<section class="band" id="lessons" style="background:var(--panel)"><div class="wrap">
+<h2>שיעורים ומחירים</h2>
+<p class="sub">שיעור הוא 40 דקות. אפשר לשלב שיעורים כפולים לפני טסט.</p>
+<div class="grid" id="lessonGrid"></div>
+<p class="sample">מחירים לדוגמה. יעודכנו לפי המחירון שלכם.</p>
+</div></section>
+
+<section class="band theory" id="theory"><div class="wrap cols">
+<div>
+<h2>פינת התאוריה</h2>
+<p class="sub">המבחן העיוני הוא הצעד הראשון. אלה הנתונים הרשמיים, וזה מה שצריך כדי לעבור.</p>
+<div class="tfacts"><div><b>30</b><span>שאלות אמריקאיות</span></div><div><b>26</b><span>תשובות נכונות כדי לעבור</span></div><div><b>40</b><span>דקות למבחן</span></div><div><b>5</b><span>שנים תוקף לתוצאה</span></div></div>
 </div>
-
-<div class="buy">
-<span class="tag">קולקציית Riviera</span>
-<h1>AZURO Riviera, עדשות מקוטבות שרואים איתן את הים באמת</h1>
-<p class="lead">מסגרת אצטט איטלקית, ציר מתכת קפיצי ועדשות שחוסמות 100% מקרינת UV וחותכות את הסנוור מהמים, מהכביש ומהחול.</p>
-<div class="price"><strong id="p">₪0</strong><s id="was"></s><span class="save" id="save"></span></div>
-<p class="pay">או <b id="mo"></b> × 3 תשלומים ללא ריבית</p>
-<p class="lbl">צבע מסגרת: <span id="fname"></span></p>
-<div class="sw" role="radiogroup" aria-label="צבע מסגרת" id="sw"></div>
-<p class="lbl">עדשה</p>
-<div class="lens" role="radiogroup" aria-label="סוג עדשה" id="lens"></div>
-<button class="cta" id="add">הוספה לעגלה</button>
-<button class="ghost" id="ask">לא בטוחים במידה? דברו איתנו</button>
-<ul class="checks"><li>משלוח חינם עד הבית</li><li>אחריות לשנתיים</li><li>30 יום להחזרה</li><li>אפשר להוסיף מרשם</li></ul>
-<p class="sample">דמו: מותג, מחירים ומפרט לדוגמה בלבד.</p>
+<div>
+<h3 style="margin-bottom:14px">קישורים שימושיים</h3>
+<div class="links" id="links"></div>
 </div>
 </div></section>
 
-<section class="band sea"><div class="wrap strip">
-<div><b>UV400</b><span>חסימת קרינה מלאה</span></div>
-<div><b>100%</b><span>עדשות מקוטבות</span></div>
-<div><b>24 גרם</b><span>קלות על האף</span></div>
-<div><b>2 שנים</b><span>אחריות</span></div>
+<section class="band" id="news"><div class="wrap">
+<div class="newshd"><div><h2>חדשות נהיגה ותעבורה</h2><span class="upd" id="upd"></span></div>
+<div class="chips" id="chips" role="group" aria-label="סינון לפי נושא"></div></div>
+<div class="feed" id="feed"></div>
+<div class="more"><button class="btn out" id="moreBtn" hidden>עוד חדשות</button></div>
 </div></section>
 
-<section class="band" id="tech"><div class="wrap">
-<h2>מה יש בתוך העדשה</h2>
-<div class="grid" id="techGrid"></div>
+<section class="band" style="padding-top:0"><div class="wrap about">
+<div class="ava"><svg viewBox="0 0 120 120" width="80%" aria-hidden="true"><circle cx="60" cy="46" r="22" fill="#0b5bd3"/><path d="M20 108C22 82 40 72 60 72S98 82 100 108Z" fill="#0b5bd3"/></svg></div>
+<div><h2>נעים להכיר, רון</h2><p class="sub" style="margin:0">מורה נהיגה מוסמך. אני מאמין שתלמיד רגוע לומד מהר יותר, ולכן כל שיעור מתחיל במקום שבו אתם מרגישים בנוח ומתקדם בקצב שלכם. אחרי הטסט נשמח לראות אתכם נוהגים בביטחון, גם בכביש המהיר וגם בחניה ברוורס.</p><p class="sample">טקסט לדוגמה. יוחלף בתיאור מעמוד הפייסבוק.</p></div>
 </div></section>
 
-<section class="band" id="uses" style="background:var(--panel)"><div class="wrap">
-<h2>למה זה מתאים</h2>
-<div class="grid" id="useGrid"></div>
-</div></section>
-
-<section class="band" id="size"><div class="wrap cols">
-<div><h2>מידות ומפרט</h2>
-<svg class="size" viewBox="0 0 400 170" role="img" aria-label="מידות המסגרת"><use href="#specs" x="0" y="-60" width="400" height="300"/><path d="M66 30H190M66 24v12M190 24v12" stroke="#ff6b5a" stroke-width="2.5"/><text x="128" y="20" font-size="15" fill="currentColor" font-family="Heebo" text-anchor="middle">52 מ״מ</text><path d="M192 30H208" stroke="#1747d6" stroke-width="2.5"/><text x="200" y="20" font-size="13" fill="currentColor" font-family="Heebo" text-anchor="middle">19</text></svg>
-<table id="specT"></table><p class="sample">נתונים לדוגמה.</p></div>
-<div id="faq"><h2>שאלות נפוצות</h2><div id="faqL"></div></div>
-</div></section>
-
-<section class="band" style="padding-top:0"><div class="wrap">
-<h2>ביקורות לקוחות</h2>
-<div class="empty"><h3 style="color:var(--ink);margin-bottom:6px">עוד אין ביקורות</h3>באתר האמיתי אפליקציית ביקורות תציג כאן ביקורות של לקוחות שקנו, עם תמונות ודירוג.</div>
+<section class="band contact" id="contact"><div class="wrap cols">
+<div><h2>מתאמים שיעור ראשון</h2><p class="sub">השאירו פרטים ותקבלו הודעת וואטסאפ מוכנה לשליחה. אפשר גם להתקשר: <b style="white-space:nowrap">050-000-0000</b></p>
+<p class="sample">מספר לדוגמה.</p></div>
+<div>
+<form id="form">
+<label>שם<input id="fName" required autocomplete="name"></label>
+<label>אזור<input id="fArea" placeholder="למשל: רמת גן"></label>
+<label>סוג רכב<select id="fGear"><option>אוטומט</option><option>ידני</option><option>עוד לא יודע/ת</option></select></label>
+<label>איפה אתם בתהליך?<select id="fStage"><option>עוד לא התחלתי</option><option>עברתי תאוריה</option><option>כבר לומד/ת ורוצה להחליף מורה</option><option>יש לי רישיון ורוצה רענון</option></select></label>
+<button class="btn" type="submit">הכנת הודעה</button>
+</form>
+<div class="result" id="result" role="status"><p style="margin-top:0" id="msgText"></p><a class="btn wa" id="waLink" href="#">שליחה בוואטסאפ</a></div>
+</div>
 </div></section>
 </main>
 
 <footer class="band"><div class="wrap grid">
-<div><a class="logo" href="#top">AZUR<i>O</i></a><p>משקפי שמש מקוטבים. מותג לדוגמה.</p></div>
-<div><h3>מידע</h3><a href="#tech">העדשות</a><a href="#size">מידות</a><a href="#faq">שאלות נפוצות</a></div>
-<div><h3>שירות</h3><a href="#top">משלוחים והחזרות</a><a href="#top">אחריות</a><a href="#top">מדיניות פרטיות</a></div>
-<div><h3>עדכונים ומבצעים</h3><form class="news" id="news"><input type="email" required placeholder="המייל שלך" aria-label="אימייל"><button>הרשמה</button></form></div>
+<div><a class="logo" href="#top" style="color:#fff"><span class="l">ל</span>נהיגה עם רון</a><p>שיעורי נהיגה והכנה לטסט.</p></div>
+<div><h3>באתר</h3><a href="#road">הדרך לרישיון</a><a href="#lessons">שיעורים ומחירים</a><a href="#theory">תאוריה</a><a href="#news">חדשות</a></div>
+<div><h3>מידע רשמי</h3><a href="https://www.gov.il/he/service/apply_for_new_driver_drivers_license">הוצאת רישיון נהיגה (gov.il)</a><a href="https://www.gov.il/he/departments/ministry_of_transport_and_road_safety">משרד התחבורה</a></div>
+<div><h3>צרו קשר</h3><a href="#contact">050-000-0000</a><a href="#contact">וואטסאפ</a></div>
 </div></footer>
 
-<button class="fab" id="fab" aria-label="צ׳אט"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Z"/></svg></button>
-<div class="chat" id="chat" role="dialog" aria-label="צ׳אט"><p><b>היי, אני הצ׳אט של AZURO</b><br>במה אפשר לעזור?</p><div id="topics"></div></div>
-<div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="עגלה"><button class="x" id="closeCart" aria-label="סגירה">×</button><h2 style="margin:8px 0 4px">העגלה שלך</h2><div id="lines" style="flex:1;overflow:auto"></div><div class="total"><span>סה״כ</span><span id="tot">₪0</span></div><button class="cta" id="checkout">לתשלום</button><div class="note" id="note">בחנות האמיתית הכפתור הזה מעביר לתשלום של Shopify: כרטיס אשראי, Bit, Apple Pay ותשלומים.</div></aside>
-<div class="toast" id="toast" role="status"></div>
+<a class="fab" id="fab" href="#contact" aria-label="וואטסאפ"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Z"/></svg></a>
 
+<script type="application/json" id="fallback">{"updated":"2026-11-28T14:00:00+02:00","items":[
+{"date":"2026-11-09","tag":"רישיון","title":"רישיון B יאפשר לנהוג ברכב מסחרי חשמלי עד 4.25 טון","summary":"תיקון לתקנות התעבורה מאפשר לבעלי רישיון רגיל לנהוג ברכב מסחרי חשמלי כבד יותר, בלי רישיון C1. ההיתר חל על מי שמחזיק רישיון B שנתיים לפחות, ורק ברכבים שאושרו לכך.","source":"פלאג מג","url":"https://www.plugmag.co.il/new-driving-license-regulations-israel-2026/"},
+{"date":"2026-11-01","tag":"חוקים","title":"עוברים לנהיגת חורף: אורות דלוקים גם ביום","summary":"מ-1 בנובמבר חובה להדליק אורות בכבישים בינעירוניים גם בשעות היום, עד סוף עונת החורף.","source":"משרד התחבורה","url":"https://www.gov.il/he/departments/ministry_of_transport_and_road_safety"},
+{"date":"2026-08-18","tag":"רישיון","title":"ביטול הטסט הפנימי ו-22 שיעורים? עדיין רק טיוטה","summary":"משרד התחבורה הציע לבטל את חובת הטסט הפנימי ולהוריד את המינימום ל-22 שיעורים ללומדים על אוטומט. נכון לעכשיו זו הצעה, והחובה היא עדיין 28 שיעורים וטסט פנימי.","source":"מורה נהיגה","url":"https://more-nehiga.co.il/2026/08/18/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA-%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%9F-%D7%A0%D7%94%D7%99%D7%92%D7%94-2026/"},
+{"date":"2026-08-08","tag":"קנסות","title":"דוחות עד 1,500 ₪ עוברים למסלול המינהלי","summary":"השלב השני של חוק הפרות תעבורה מינהליות נכנס לתוקף. נהג שצובר 3 הפרות בתוך 3 שנים (לא כולל חניה) ישלם כפל קנס על ההפרה הרביעית.","source":"אייס","url":"https://www.ice.co.il/auto/news/article/1102367"},
+{"date":"2026-04-01","tag":"טסט","title":"אגרות 2026: כמה עולה טסט","summary":"אגרת הטסט לרכב פרטי היא 165 ₪, ולמורה משלמים עד 229 ₪ על העמדת הרכב למבחן. האגרות מתעדכנות כל שנה ב-1 באפריל.","source":"כל זכות","url":"https://www.kolzchut.org.il/he/%D7%9E%D7%91%D7%97%D7%9F_%D7%A0%D7%94%D7%99%D7%92%D7%94_%D7%9E%D7%A2%D7%A9%D7%99_(%D7%98%D7%A1%D7%98)_%D7%9C%D7%A8%D7%9B%D7%91_%D7%A4%D7%A8%D7%98%D7%99"}]}</script>
 <script>
 {
-const $=s=>document.querySelector(s),ils=n=>'₪'+Math.round(n).toLocaleString('he-IL');
-const BASE=490,WAS=620;
-const frames=[{id:'black',name:'שחור מט',c:'#14161c'},{id:'tort',name:'צב חום',c:'#6e3f1c'},{id:'navy',name:'כחול עמוק',c:'#1d3f8f'},{id:'clear',name:'קריסטל',c:'#b9cde6'}];
-const lenses=[
-{id:'grey',name:'אפור מקוטב',add:0,l1:'#26303c',l2:'#5d6b7c',d:'צבעים טבעיים, הכי נוח לנהיגה'},
-{id:'blue',name:'מראה כחולה',add:60,l1:'#0b3cc0',l2:'#5fc8ff',d:'מקוטבת עם ציפוי מראה, מושלם לים',pop:1},
-{id:'sunset',name:'שקיעה',add:90,l1:'#3a2a63',l2:'#f08a6b',d:'גרדיאנט מקוטב, מגביר ניגודיות בערב'}];
-const tech=[
-['קיטוב אמיתי','שכבה מקוטבת בתוך העדשה חוסמת את הסנוור שמשתקף ממים וכבישים.','M12 40L44 16M20 44L48 22M8 32L36 10'],
-['UV400','חוסמת 100% מקרינת UVA ו-UVB עד 400 ננומטר.','M28 10v8M28 38v8M10 28h8M38 28h8M28 22a6 6 0 1 0 .1 0'],
-['עמידה בשריטות','ציפוי קשיח משני הצדדים ושכבה שדוחה מים וטביעות אצבע.','M14 42L42 14M18 14h24v24'],
-['ציר קפיצי','ציר מתכת עם קפיץ שמתאים את עצמו לרוחב הפנים ולא נשבר.','M10 28h22M32 20v16M32 28h14']];
-const uses=[['נהיגה','העדשה האפורה מורידה סנוור מהכביש בלי לשנות את צבעי הרמזורים.'],['ים ובריכה','המראה הכחולה חותכת את הבוהק מהמים ושומרת על העיניים לאורך כל היום.'],['ספורט בחוץ','24 גרם ורפידות אף שלא מחליקות, גם בריצה וברכיבה.'],['עיר ויומיום','עיצוב קלאסי שמתאים לכל לבוש, מהבוקר ועד השקיעה.']];
-const specs=[['רוחב עדשה','52 מ״מ'],['גשר','19 מ״מ'],['אורך זרוע','145 מ״מ'],['משקל','24 גרם'],['מסגרת','אצטט'],['עדשות','TAC מקוטבות, UV400'],['בקופסה','נרתיק קשיח, מטלית']];
-const faq=[
-['מה זה עדשה מקוטבת?','עדשה עם שכבה שחוסמת אור מוחזר אופקי, כמו בוהק ממים או מכביש. רואים חד יותר והעיניים מתעייפות פחות.'],
-['אפשר להוסיף מרשם?','כן. בעגלה אפשר להוסיף עדשות מרשם, ומשלימים את פרטי המרשם אחרי ההזמנה.'],
-['איך יודעים שהמידה מתאימה?','המידה היא 52-19-145, הכי נפוצה. השוו למשקפיים שיש לכם: המספרים מודפסים בצד הפנימי של הזרוע.'],
-['ואם לא מתאים?','30 יום להחזרה או החלפה, והמשלוח חזרה עלינו.'],
-['כמה זמן לוקח משלוח?','בדמו הזה: 2 עד 4 ימי עסקים, חינם.']];
-const ic=d=>`<svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" fill="#1747d6" opacity=".12"/><path d="${d}" fill="none" stroke="#1747d6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-$('#techGrid').innerHTML=tech.map(t=>`<div class="card">${ic(t[2])}<h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
-$('#useGrid').innerHTML=uses.map(u=>`<div class="card" style="background:var(--bg)"><h3>${u[0]}</h3><p>${u[1]}</p></div>`).join('');
-$('#specT').innerHTML=specs.map(s=>`<tr><td>${s[0]}</td><td>${s[1]}</td></tr>`).join('');
-$('#faqL').innerHTML=faq.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}</summary><div>${f[1]}</div></details>`).join('');
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const PHONE='972500000000'; // TODO: real WhatsApp number
 
-let fr=frames[0],ln=lenses[1];
-const root=document.documentElement.style;
-const render=()=>{
- $('#sw').innerHTML=frames.map(f=>`<button role="radio" aria-checked="${f===fr}" aria-label="${f.name}" data-id="${f.id}" style="background:${f.c}"></button>`).join('');
- $('#lens').innerHTML=lenses.map(l=>`<button class="opt" role="radio" aria-checked="${l===ln}" data-id="${l.id}"><span class="dot"></span><span class="chip" style="background:linear-gradient(${l.l1},${l.l2})"></span><b>${l.name}${l.pop?'<span class="pop">הכי נמכר</span>':''}</b><em>${l.add?'+'+ils(l.add):'כלול'}</em><small>${l.d}</small></button>`).join('');
- $('#fname').textContent=fr.name;
- root.setProperty('--frame',fr.c);root.setProperty('--l1',ln.l1);root.setProperty('--l2',ln.l2);
- const p=BASE+ln.add,w=WAS+ln.add;
- $('#p').textContent=ils(p);$('#was').textContent=ils(w);$('#save').textContent='חוסכים '+ils(w-p);$('#mo').textContent=ils(p/3);};
-$('#sw').addEventListener('click',e=>{const b=e.target.closest('button');if(b){fr=frames.find(f=>f.id===b.dataset.id);render();$('#sw').querySelector(`[data-id=${fr.id}]`).focus()}});
-$('#lens').addEventListener('click',e=>{const b=e.target.closest('.opt');if(b){ln=lenses.find(l=>l.id===b.dataset.id);render();$('#lens').querySelector(`[data-id=${ln.id}]`).focus()}});
-render();
+const ico={eye:'<path d="M3 20s6-10 17-10 17 10 17 10-6 10-17 10S3 20 3 20Z" transform="scale(1)" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="5" fill="currentColor"/>',
+book:'<path d="M6 8h12a4 4 0 0 1 4 4v20a3 3 0 0 0-3-3H6ZM34 8H24a4 4 0 0 0-2 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M34 8v21H25a3 3 0 0 0-3 3" fill="none" stroke="currentColor" stroke-width="3"/>',
+wheel:'<circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="20" cy="20" r="4" fill="currentColor"/><path d="M6 18h28M20 24v10" stroke="currentColor" stroke-width="3.5"/>',
+check:'<path d="M8 21l8 8 16-17" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+flag:'<path d="M10 34V6M10 7h20l-4 7 4 7H10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>'};
+const stops=[['eye','בקשה ובדיקת ראייה','ממלאים בקשה מקוונת, מצטלמים ועושים בדיקת ראייה.'],['book','מבחן תאוריה','30 שאלות במחשב. אפשר לגשת מגיל 15 וחצי.'],['wheel','28 שיעורי נהיגה','לפחות 28 שיעורים לפני טסט. מתחילים מגיל 16 וחצי.'],['check','טסט פנימי','בדיקת מוכנות שלי לפני שמגישים לטסט.'],['flag','טסט ורישיון','כ-25 דקות עם בוחן. אחרי זה נהיגה עם מלווה.']];
+$('#stops').innerHTML=stops.map(s=>`<div class="stop"><div class="sg"><svg viewBox="0 0 40 40" aria-hidden="true">${ico[s[0]]}</svg></div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
 
-const track=$('#track'),slides=[...track.children];let cur=0;
-$('#thumbs').innerHTML=slides.map((s,i)=>`<button aria-label="תמונה ${i+1}" data-i="${i}">${s.querySelector('svg').outerHTML}</button>`).join('');
-const thumbs=[...$('#thumbs').children];
-const mark=i=>{cur=i;$('#count').textContent=`${i+1}/${slides.length}`;thumbs.forEach((t,j)=>t.setAttribute('aria-current',i===j))};
-const go=i=>{i=(i+slides.length)%slides.length;slides[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest',inline:'center'});mark(i)};
-thumbs.forEach(t=>t.addEventListener('click',()=>go(+t.dataset.i)));
-$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
-track.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(cur+1);if(e.key==='ArrowRight')go(cur-1)});
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&en.intersectionRatio>.6)mark(slides.indexOf(en.target))}),{root:track,threshold:.6});
-slides.forEach(s=>io.observe(s));mark(0);
+const lessons=[{n:'שיעור בודד',p:'190',u:'ל-40 דקות',d:'מתאים להתחלה, לשיעור ניסיון או להשלמה לפני טסט.'},
+{n:'חבילת 10 שיעורים',p:'1,800',u:'במקום 1,900',d:'תשלום מראש, אותו מורה ואותו רכב לאורך כל הדרך.',hot:1},
+{n:'הכנה לטסט',p:'420',u:'שיעור כפול + מסלול',d:'נוהגים על מסלולי הטסט באזור ומתרגלים את כל מה שהבוחן בודק.'},
+{n:'רענון לבעלי רישיון',p:'210',u:'ל-40 דקות',d:'לחזור לנהוג אחרי הפסקה, נהיגה בכביש מהיר או חניה במקום צפוף.'}];
+$('#lessonGrid').innerHTML=lessons.map(l=>`<div class="card${l.hot?' hot':''}">${l.hot?'<span class="pill">הכי משתלם</span>':''}<h3>${l.n}</h3><p>${l.d}</p><div class="pr">₪${l.p} <small>${l.u}</small></div></div>`).join('');
 
-let cart=[];
-const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2200)};
-const renderCart=()=>{
- $('#cc').textContent=cart.length;
- $('#lines').innerHTML=cart.length?cart.map((c,i)=>`<div class="line"><div><b>AZURO Riviera</b><br><small style="color:var(--mute)">${c.f} · ${c.l}</small><br><button data-r="${i}">הסרה</button></div><b style="white-space:nowrap">${ils(c.p)}</b></div>`).join(''):'<p style="color:var(--mute)">העגלה ריקה.</p>';
- $('#tot').textContent=ils(cart.reduce((a,c)=>a+c.p,0));};
-const open=v=>{$('#drawer').classList.toggle('open',v);$('#scrim').classList.toggle('open',v);if(!v)$('#note').style.display='none'};
-$('#add').onclick=()=>{cart.push({f:fr.name,l:ln.name,p:BASE+ln.add});renderCart();toast('נוסף לעגלה');open(true)};
-$('#lines').addEventListener('click',e=>{const r=e.target.dataset.r;if(r!==undefined){cart.splice(+r,1);renderCart()}});
-$('#openCart').onclick=()=>open(true);$('#closeCart').onclick=()=>open(false);$('#scrim').onclick=()=>open(false);
-$('#checkout').onclick=()=>{$('#note').style.display='block'};
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){open(false);$('#chat').classList.remove('open')}});
-renderCart();
+const links=[['gov','הוצאת רישיון נהיגה','השלבים הרשמיים באתר gov.il','https://www.gov.il/he/service/apply_for_new_driver_drivers_license'],
+['?','מבחן התאוריה, שלב אחר שלב','רישום, אגרה, ערעור ותוקף, בכל זכות','https://www.kolzchut.org.il/he/%D7%9E%D7%91%D7%97%D7%9F_%D7%A0%D7%94%D7%99%D7%92%D7%94_%D7%A2%D7%99%D7%95%D7%A0%D7%99_(%D7%AA%D7%99%D7%90%D7%95%D7%A8%D7%99%D7%94)'],
+['PDF','מאגר שאלות לתרגול','מבוסס על מאגר רשות הרישוי, ממשרד החינוך','https://meyda.education.gov.il/files/Zahav/AlYesodi/magar-sheelot-ivrit-0524.pdf'],
+['טסט','מה קורה בטסט','אגרות, משך המבחן והיתר נהיגה, בכל זכות','https://www.kolzchut.org.il/he/%D7%9E%D7%91%D7%97%D7%9F_%D7%A0%D7%94%D7%99%D7%92%D7%94_%D7%9E%D7%A2%D7%A9%D7%99_(%D7%98%D7%A1%D7%98)_%D7%9C%D7%A8%D7%9B%D7%91_%D7%A4%D7%A8%D7%98%D7%99'],
+['16+','טסט, בשפה של בני נוער','כל זכות לנוער','https://teen.kolzchut.org.il/he/%D7%96%D7%9B%D7%95%D7%AA:%D7%9E%D7%91%D7%97%D7%9F_%D7%A0%D7%94%D7%99%D7%92%D7%94_%D7%9E%D7%A2%D7%A9%D7%99_(%D7%98%D7%A1%D7%98)'],
+['חוק','חדשות ועדכונים ממשרד התחבורה','הודעות רשמיות, נהיגת חורף ותקנות','https://www.gov.il/he/departments/ministry_of_transport_and_road_safety']];
+$('#links').innerHTML=links.map(l=>`<a class="lk" href="${l[3]}"><span class="ic">${l[0]}</span><b>${l[1]}</b><small>${l[2]}</small><span class="go" aria-hidden="true">←</span></a>`).join('');
 
-const topics={'איזו עדשה מתאימה לי?':'לנהיגה: אפור מקוטב. לים ולבריכה: מראה כחולה. לשעות הערב: שקיעה.','איך בודקים מידה?':'המידה שלנו 52-19-145. המספרים של המשקפיים שלכם מודפסים בצד הפנימי של הזרוע.','להוסיף מרשם':'באתר האמיתי כאן תיפתח שיחת וואטסאפ עם אופטומטריסט.'};
-const renderTopics=()=>{$('#topics').innerHTML=Object.keys(topics).map(t=>`<button>${t}</button>`).join('')};
-$('#topics').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&topics[b.textContent]){$('#topics').innerHTML=`<p style="color:var(--mute)">${topics[b.textContent]}</p><button id="back">חזרה</button>`;$('#back').onclick=renderTopics}});
-renderTopics();
-$('#fab').onclick=()=>$('#chat').classList.toggle('open');
-$('#ask').onclick=()=>$('#chat').classList.add('open');
-$('#news').addEventListener('submit',e=>{e.preventDefault();e.target.reset();toast('נרשמת לעדכונים (דמו)')});
+/* news feed: news.json is refreshed daily by a GitHub Action; embedded copy is the fallback */
+let all=[],tag='הכל',shown=6;
+const fmt=d=>{const t=new Date(d);return isNaN(t)?'':t.toLocaleDateString('he-IL',{day:'numeric',month:'long',year:'numeric'})};
+const renderNews=()=>{
+ const tags=['הכל',...new Set(all.map(i=>i.tag).filter(Boolean))];
+ $('#chips').innerHTML=tags.map(t=>`<button aria-pressed="${t===tag}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+ const list=all.filter(i=>tag==='הכל'||i.tag===tag);
+ $('#feed').innerHTML=list.length?list.slice(0,shown).map(i=>`<article class="news"><div class="meta"><span class="tg">${esc(i.tag)}</span><time datetime="${esc(i.date)}">${esc(fmt(i.date))}</time></div><h3><a href="${esc(safeUrl(i.url))}">${esc(i.title)}</a></h3>${i.summary?`<p>${esc(i.summary)}</p>`:''}<span class="src">מקור: ${esc(i.source)}</span></article>`).join(''):'<p class="upd">אין עדיין חדשות בנושא הזה.</p>';
+ $('#moreBtn').hidden=list.length<=shown;};
+const load=d=>{all=(d.items||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));$('#upd').textContent=d.updated?'עודכן ב-'+fmt(d.updated):'';renderNews()};
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tag=b.dataset.t;shown=6;renderNews()}});
+$('#moreBtn').onclick=()=>{shown+=6;renderNews()};
+let fb={};try{fb=JSON.parse($('#fallback').textContent)}catch(e){}
+load(fb);
+fetch('news.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(load).catch(()=>{});
 
-const end=new Date('2026-12-02T23:59:00+02:00');
-const tick=()=>{let s=Math.max(0,Math.floor((end-Date.now())/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
- $('#cd').textContent=`${d} ימים ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`};
-tick();setInterval(tick,1000);
+/* contact: build a WhatsApp message */
+const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+$('#waHero').href=wa('היי רון, אשמח לפרטים על שיעורי נהיגה');$('#fab').href=$('#waHero').href;
+$('#form').addEventListener('submit',e=>{e.preventDefault();
+ const t=`היי רון, אני ${$('#fName').value.trim()}${$('#fArea').value.trim()?' מ'+$('#fArea').value.trim():''}. מעוניין/ת בשיעורי נהיגה על ${$('#fGear').value}. איפה אני בתהליך: ${$('#fStage').value}.`;
+ $('#msgText').textContent=t;$('#waLink').href=wa(t);$('#result').classList.add('on');$('#result').scrollIntoView({block:'nearest'})});
 }
 </script>
 </body>
