@@ -1,8 +1,7 @@
-# נהיגה עם רון – driving instructor website
+# גור אריה – driving school website (instructor: עודד אשרי)
 
 A Hebrew (RTL), mobile-first promotional site for a driving instructor, built with Claude.
-It's hosted for now on GitHub Pages. Instructor details, prices and the phone number are samples
-until they're replaced with the real ones from the Facebook page.
+It's hosted for now on GitHub Pages. The name and phone number are real. The about text, prices and the hero figures are still samples.
 
 ## Files
 
