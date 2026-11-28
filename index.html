@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOLTA חדר כושר חכם</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident showroom sales page, short Hebrew lines, no hype words
+   IDEA: a product spec sheet in a showroom - the machine on a lit stage, a price tag that reacts
+   PICTURE: drawn graphite tower with cable arms, four views in a swipe gallery
+   COLOUR and TYPE: white and graphite fields, one hot signal orange; Rubik titles, Heebo body
+   LAYOUT: bar, header, stage+buy box, trust strip, modes, audience, specs, FAQ, reviews, footer */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121418);--ink:light-dark(#15171c,#eef0f3);--mute:light-dark(#5b616d,#a3a9b4);
+--panel:light-dark(#f2f3f5,#1c1f25);--line:light-dark(#e1e3e8,#2c3038);--gr:light-dark(#15171c,#0b0c0f);
+--acc:#ff4a1c;--acc-ink:#fff;--stage:light-dark(#e9ebef,#1a1d23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Heebo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Heebo,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.4vw,48px);font-weight:800}h2{font-size:clamp(28px,3.4vw,40px);font-weight:700;margin-bottom:24px}
+h3{font-size:19px;font-weight:700}
+a{color:inherit}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.bar{background:var(--acc);color:var(--acc-ink);text-align:center;padding:8px 16px;font-weight:500;font-size:15px}
+.bar b{font-variant-numeric:tabular-nums;white-space:nowrap}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:1240px;margin:0 auto}
+.logo{font:800 26px Rubik;letter-spacing:.02em;text-decoration:none}.logo i{color:var(--acc);font-style:normal}
+nav{display:flex;gap:20px;flex-wrap:wrap;margin-inline-start:auto}nav a{text-decoration:none;color:var(--mute);font-weight:500}nav a:hover{color:var(--ink)}
+.cartbtn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--panel);color:var(--ink);display:flex;align-items:center;gap:8px}
+.cartbtn span{background:var(--acc);color:#fff;border-radius:11px;min-width:22px;height:22px;display:grid;place-items:center;font-size:13px;font-weight:700}
+@media(max-width:760px){nav{display:none}.cartbtn{margin-inline-start:auto}}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.gal{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:24px;background:radial-gradient(120% 90% at 50% 20%,light-dark(#fff,#262a32),var(--stage));scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:1/1;display:grid;place-items:center;position:relative}
+.slide svg{width:92%;height:92%}
+.slide figcaption{position:absolute;bottom:14px;inset-inline-start:16px;font-size:14px;color:var(--mute);background:var(--bg);padding:4px 12px;border-radius:14px}
+.count{position:absolute;top:14px;inset-inline-end:14px;background:var(--gr);color:#fff;font-size:13px;padding:4px 10px;border-radius:12px;font-variant-numeric:tabular-nums}
+.arrows{position:absolute;top:50%;inset-inline:10px;display:flex;justify-content:space-between;pointer-events:none;translate:0 -50%}
+.arrows button{pointer-events:auto;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);box-shadow:0 2px 10px #0002;font-size:20px}
+.thumbs{display:flex;gap:10px;margin-top:12px}
+.thumbs button{flex:1;aspect-ratio:1/1;max-width:88px;border-radius:14px;border:2px solid transparent;background:var(--stage);padding:4px}
+.thumbs button[aria-current=true]{border-color:var(--acc)}.thumbs svg{width:100%;height:100%}
+.buy .tag{display:inline-block;background:var(--gr);color:#fff;font-size:14px;padding:3px 12px;border-radius:12px;margin-bottom:12px}
+.lead{color:var(--mute);font-size:17px;margin:12px 0 20px;max-width:60ch}
+.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.price strong{font:800 clamp(34px,4vw,44px) Rubik;white-space:nowrap}
+.price s{color:var(--mute);white-space:nowrap}.save{color:var(--acc);font-weight:700;white-space:nowrap}
+.pay{color:var(--mute);margin:4px 0 22px}.pay b{color:var(--ink);white-space:nowrap}
+.kits{display:grid;gap:10px;margin-bottom:18px}
+.kit{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;text-align:start;padding:14px 16px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.kit[aria-checked=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 6%,var(--bg))}
+.kit .dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--line);grid-row:span 2}
+.kit[aria-checked=true] .dot{border:6px solid var(--acc)}
+.kit b{font-family:Rubik;font-size:17px}.kit em{font-style:normal;font-weight:700;white-space:nowrap}
+.kit small{grid-column:2/4;color:var(--mute);font-size:14px}
+.pop{background:var(--acc);color:#fff;font-size:12px;padding:1px 8px;border-radius:8px;margin-inline-start:6px;vertical-align:2px}
+.cta{width:100%;min-height:56px;border:0;border-radius:16px;background:var(--acc);color:#fff;font:700 19px Rubik;transition:transform .15s}
+.cta:active{transform:scale(.98)}
+.ghost{width:100%;min-height:48px;margin-top:10px;border-radius:16px;border:1px solid var(--line);background:none;color:var(--ink);font-weight:500}
+.checks{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;font-size:15px}
+.checks li::before{content:"✓";color:var(--acc);font-weight:800;margin-inline-end:8px}
+.sample{font-size:13px;color:var(--mute);margin-top:14px}
+.dark{background:var(--gr);color:#eef0f3}.dark .mute{color:#a3a9b4}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;text-align:center}
+.strip b{display:block;font:800 clamp(26px,3vw,36px) Rubik;color:var(--acc)}
+@media(max-width:700px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px}
+.card{background:var(--panel);border-radius:20px;padding:22px}
+.dark .card{background:#1f232a}
+.card svg{width:56px;height:56px;margin-bottom:12px}
+.card p{margin:6px 0 0;color:var(--mute);font-size:15px}.dark .card p{color:#a3a9b4}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 0;font:700 18px Rubik;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--acc);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details>div{padding:0 0 18px;color:var(--mute);max-width:70ch}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse}td{padding:10px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:end;font-weight:500;white-space:nowrap}
+.empty{border:2px dashed var(--line);border-radius:20px;padding:32px;text-align:center;color:var(--mute)}
+footer{background:var(--gr);color:#a3a9b4;font-size:15px}
+footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}footer a{display:block;text-decoration:none;padding:3px 0}
+.news{display:flex;gap:8px;margin-top:8px}.news input{flex:1;min-height:44px;border-radius:12px;border:1px solid #3a3f48;background:#1f232a;color:#fff;padding:0 12px;font-size:16px}
+.news button{min-height:44px;border:0;border-radius:12px;background:var(--acc);color:#fff;padding:0 16px;font-weight:700}
+.fab{position:fixed;bottom:18px;inset-inline-start:18px;z-index:30;width:60px;height:60px;border-radius:50%;border:0;background:#25d366;color:#fff;box-shadow:0 6px 20px #0004}
+.fab svg{width:30px;height:30px}
+.chat{position:fixed;bottom:90px;inset-inline-start:18px;z-index:30;width:min(320px,calc(100vw - 36px));background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 40px #0003;padding:18px;display:none}
+.chat.open{display:block}.chat p{margin:0 0 12px}
+.chat button{display:block;width:100%;text-align:start;min-height:44px;margin-top:8px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 14px}
+.drawer{position:fixed;inset-block:0;inset-inline-end:0;width:min(400px,100vw);background:var(--bg);z-index:50;box-shadow:0 0 40px #0004;padding:22px;display:flex;flex-direction:column;translate:-105% 0;transition:translate .3s}
+[dir=rtl] .drawer{translate:-105% 0}.drawer.open{translate:0 0}
+.scrim{position:fixed;inset:0;background:#0006;z-index:40;display:none}.scrim.open{display:block}
+.drawer .x{align-self:flex-end;width:44px;height:44px;border:0;background:var(--panel);color:var(--ink);border-radius:50%;font-size:20px}
+.line{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.line button{border:0;background:none;color:var(--mute);text-decoration:underline;min-height:44px}
+.total{display:flex;justify-content:space-between;font:700 20px Rubik;margin:18px 0}
+.note{background:var(--panel);border-radius:12px;padding:12px;font-size:14px;color:var(--mute);margin-top:12px;display:none}
+.toast{position:fixed;bottom:24px;left:50%;translate:-50% 0;background:var(--gr);color:#fff;padding:12px 20px;border-radius:14px;z-index:60;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.track{scroll-behavior:auto}}
+@media(max-width:600px){.checks{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="body" x1="0" x2="1"><stop offset="0" stop-color="#3a3f48"/><stop offset=".45" stop-color="#22262d"/><stop offset="1" stop-color="#111318"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#9aa1ac"/><stop offset=".5" stop-color="#5d636d"/><stop offset="1" stop-color="#3b4048"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ff4a1c" stop-opacity=".45"/><stop offset="1" stop-color="#ff4a1c" stop-opacity="0"/></radialGradient>
+<symbol id="tower" viewBox="0 0 400 400">
+<ellipse cx="200" cy="362" rx="130" ry="14" fill="#000" opacity=".18"/>
+<rect x="128" y="334" width="144" height="24" rx="10" fill="url(#metal)"/>
+<rect x="150" y="56" width="100" height="284" rx="22" fill="url(#body)"/>
+<rect x="155" y="64" width="7" height="268" rx="3.5" fill="#fff" opacity=".18"/>
+<rect x="163" y="86" width="74" height="122" rx="10" fill="#0b0c0f"/>
+<rect x="171" y="100" width="40" height="6" rx="3" fill="#ff4a1c"/>
+<rect x="171" y="114" width="56" height="4" rx="2" fill="#5d636d"/>
+<rect x="171" y="124" width="48" height="4" rx="2" fill="#5d636d"/>
+<circle cx="200" cy="170" r="22" fill="none" stroke="#2c3038" stroke-width="6"/>
+<path d="M200 148a22 22 0 0 1 21 28" fill="none" stroke="#ff4a1c" stroke-width="6" stroke-linecap="round"/>
+<rect x="150" y="238" width="100" height="6" fill="#ff4a1c"/>
+</symbol>
+</defs>
+</svg>
+
+<div class="bar">מבצע השקה: עד ₪2,000 הנחה על כל הערכות · נגמר בעוד <b id="cd">--</b></div>
+<header><div class="hd">
+<a class="logo" href="#top">VOLT<i>A</i></a>
+<nav aria-label="ראשי"><a href="#modes">איך זה עובד</a><a href="#who">למי זה מתאים</a><a href="#specs">מפרט</a><a href="#faq">שאלות נפוצות</a></nav>
+<button class="cartbtn" id="openCart" aria-label="עגלת קניות">עגלה <span id="cc">0</span></button>
+</div></header>
+
+<main id="top">
+<section class="band"><div class="wrap hero">
+<div class="gal">
+<div class="track" id="track" tabindex="0" aria-label="גלריית מוצר">
+<figure class="slide" style="margin:0"><svg viewBox="0 0 400 400" role="img" aria-label="המכשיר מלפנים"><circle cx="200" cy="200" r="170" fill="url(#glow)"/><use href="#tower"/><rect x="126" y="104" width="18" height="214" rx="9" fill="url(#metal)"/><rect x="256" y="104" width="18" height="214" rx="9" fill="url(#metal)"/><circle cx="135" cy="112" r="9" fill="#ff4a1c"/><circle cx="265" cy="112" r="9" fill="#ff4a1c"/></svg><figcaption>מבט קדמי, זרועות סגורות</figcaption></figure>
+<figure class="slide" style="margin:0"><svg viewBox="0 0 400 400" role="img" aria-label="זרועות פתוחות"><circle cx="200" cy="210" r="170" fill="url(#glow)"/><use href="#tower"/><g transform="rotate(38 140 300)"><rect x="131" y="110" width="18" height="196" rx="9" fill="url(#metal)"/><circle cx="140" cy="118" r="9" fill="#ff4a1c"/></g><g transform="rotate(-38 260 300)"><rect x="251" y="110" width="18" height="196" rx="9" fill="url(#metal)"/><circle cx="260" cy="118" r="9" fill="#ff4a1c"/></g><path d="M37 166 L60 250 M363 166 L340 250" stroke="#15171c" stroke-width="2.5"/><rect x="44" y="248" width="32" height="12" rx="6" fill="#15171c"/><rect x="324" y="248" width="32" height="12" rx="6" fill="#15171c"/></svg><figcaption>זרועות פתוחות לאימון כבלים</figcaption></figure>
+<figure class="slide" style="margin:0"><svg viewBox="0 0 400 400" role="img" aria-label="מסך האימון"><rect x="60" y="50" width="280" height="300" rx="28" fill="url(#body)"/><rect x="78" y="68" width="244" height="264" rx="18" fill="#0b0c0f"/><text x="300" y="104" fill="#a3a9b4" font-size="16" font-family="Heebo" text-anchor="end">חתירה בכבל · סט 3/4</text><circle cx="200" cy="200" r="64" fill="none" stroke="#2c3038" stroke-width="14"/><path d="M200 136a64 64 0 1 1 -61 83" fill="none" stroke="#ff4a1c" stroke-width="14" stroke-linecap="round"/><text x="200" y="208" fill="#fff" font-size="40" font-family="Rubik" font-weight="800" text-anchor="middle">42</text><text x="200" y="232" fill="#a3a9b4" font-size="15" font-family="Heebo" text-anchor="middle">ק״ג</text><rect x="100" y="292" width="200" height="10" rx="5" fill="#2c3038"/><rect x="160" y="292" width="140" height="10" rx="5" fill="#ff4a1c"/></svg><figcaption>מסך עם מאמן ומעקב משקל</figcaption></figure>
+<figure class="slide" style="margin:0"><svg viewBox="0 0 400 400" role="img" aria-label="מידות כשהוא מקופל"><rect x="40" y="40" width="22" height="320" fill="#c9cdd4" opacity=".5"/><use href="#tower" x="-20"/><rect x="106" y="104" width="18" height="214" rx="9" fill="url(#metal)"/><rect x="236" y="104" width="18" height="214" rx="9" fill="url(#metal)"/><path d="M106 380 H254" stroke="#ff4a1c" stroke-width="2.5"/><path d="M106 372v16M254 372v16" stroke="#ff4a1c" stroke-width="2.5"/><text x="180" y="398" font-size="16" fill="#5b616d" font-family="Heebo" text-anchor="middle">56 ס״מ</text><path d="M300 56 V358" stroke="#ff4a1c" stroke-width="2.5"/><path d="M292 56h16M292 358h16" stroke="#ff4a1c" stroke-width="2.5"/><text x="314" y="212" font-size="16" fill="#5b616d" font-family="Heebo">1.6 מ׳</text></svg><figcaption>מקופל ליד הקיר, תופס 0.3 מ״ר</figcaption></figure>
+</div>
+<span class="count" id="count">1/4</span>
+<div class="arrows"><button id="prev" aria-label="הקודם">›</button><button id="next" aria-label="הבא">‹</button></div>
+<div class="thumbs" id="thumbs"></div>
+</div>
+
+<div class="buy">
+<span class="tag">חדש · דור 2</span>
+<h1>VOLTA, חדר כושר שלם בגודל של מקרר</h1>
+<p class="lead">שני מנועים חכמים מייצרים התנגדות של עד 100 ק״ג, בלי צלחות משקולות. מאמן על המסך בונה לך תוכנית ומתאים את המשקל תוך כדי.</p>
+<div class="price"><strong id="p">₪0</strong><s id="was"></s><span class="save" id="save"></span></div>
+<p class="pay">או <b id="mo"></b> לחודש, ב-18 תשלומים ללא ריבית</p>
+<div class="kits" role="radiogroup" aria-label="בחירת ערכה" id="kits"></div>
+<button class="cta" id="add">הוספה לעגלה</button>
+<button class="ghost" id="ask">לא בטוחים איזו ערכה? דברו איתנו</button>
+<ul class="checks"><li>משלוח והצבה עד הבית</li><li>אחריות לשנתיים</li><li>מעל 500 תרגילים מודרכים</li><li>30 יום להחזרה</li></ul>
+<p class="sample">דמו: מותג, מחירים ומפרט לדוגמה בלבד.</p>
+</div>
+</div></section>
+
+<section class="band dark"><div class="wrap strip">
+<div><b>100 ק״ג</b><span class="mute">התנגדות מקסימלית</span></div>
+<div><b>0.3 מ״ר</b><span class="mute">כשהוא מקופל</span></div>
+<div><b>4</b><span class="mute">מצבי התנגדות</span></div>
+<div><b>45 dB</b><span class="mute">שקט כמו מקרר</span></div>
+</div></section>
+
+<section class="band" id="modes"><div class="wrap">
+<h2>ארבעה מצבי התנגדות, מכשיר אחד</h2>
+<div class="grid" id="modeGrid"></div>
+</div></section>
+
+<section class="band" id="who" style="background:var(--panel)"><div class="wrap">
+<h2>למי זה מתאים</h2>
+<div class="grid" id="whoGrid"></div>
+</div></section>
+
+<section class="band" id="specs"><div class="wrap cols">
+<div><h2>מפרט טכני</h2><table id="specT"></table><p class="sample">נתונים לדוגמה.</p></div>
+<div id="faq"><h2>שאלות נפוצות</h2><div id="faqL"></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>ביקורות לקוחות</h2>
+<div class="empty"><h3 style="color:var(--ink);margin-bottom:6px">עוד אין ביקורות</h3>באתר האמיתי אפליקציית ביקורות תציג כאן ביקורות של לקוחות שקנו, עם תמונות ודירוג.</div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap grid">
+<div><a class="logo" href="#top" style="color:#fff">VOLT<i>A</i></a><p>חדר כושר חכם לבית. מותג לדוגמה.</p></div>
+<div><h3>מידע</h3><a href="#specs">מפרט</a><a href="#faq">שאלות נפוצות</a><a href="#who">למי זה מתאים</a></div>
+<div><h3>שירות</h3><a href="#top">משלוחים והחזרות</a><a href="#top">אחריות</a><a href="#top">מדיניות פרטיות</a></div>
+<div><h3>עדכונים ומבצעים</h3><form class="news" id="news"><input type="email" required placeholder="המייל שלך" aria-label="אימייל"><button>הרשמה</button></form></div>
+</div></footer>
+
+<button class="fab" id="fab" aria-label="צ׳אט"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Z"/></svg></button>
+<div class="chat" id="chat" role="dialog" aria-label="צ׳אט"><p><b>היי, אני הצ׳אט של VOLTA</b><br>במה אפשר לעזור?</p><div id="topics"></div></div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="עגלה"><button class="x" id="closeCart" aria-label="סגירה">×</button><h2 style="margin:8px 0 4px">העגלה שלך</h2><div id="lines" style="flex:1;overflow:auto"></div><div class="total"><span>סה״כ</span><span id="tot">₪0</span></div><button class="cta" id="checkout">לתשלום</button><div class="note" id="note">בחנות האמיתית הכפתור הזה מעביר לתשלום של Shopify: כרטיס אשראי, Bit, Apple Pay ותשלומים.</div></aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),ils=n=>'₪'+Math.round(n).toLocaleString('he-IL');
+const kits=[
+{id:'one',name:'VOLTA One',price:11490,was:12990,inc:'המכשיר, 2 ידיות, רצועת קרסול'},
+{id:'plus',name:'VOLTA Plus',price:13990,was:15990,inc:'One + ספסל מתקפל ומוט קצר',pop:1},
+{id:'pro',name:'VOLTA Pro',price:16490,was:18490,inc:'Plus + ספסל מתכוונן, מוט ארוך, חבל ומתאם חתירה'}];
+const modes=[
+['קבוע','משקל רגיל שמרגיש כמו משקולת חופשית, בקפיצות של חצי קילו.','M8 28h40M14 20v16M42 20v16'],
+['אלסטי','ההתנגדות עולה ככל שמושכים, כמו גומיית אימון.','M8 40C20 40 22 16 48 16'],
+['אקסצנטרי','יותר משקל בהורדה ופחות בהרמה, לבניית כוח מהירה.','M10 18l18 20 18-20'],
+['חתירה','מצב אירובי עם ידית חתירה ומעקב קצב על המסך.','M8 36h40M16 36l10-18 10 18']];
+const who=[
+['אין זמן לחדר כושר','אימון של 30 דקות בבית, בלי נסיעות ובלי לחכות למכשיר.'],
+['דירה קטנה','מתקפל לרוחב של 56 ס״מ ונעמד ליד הקיר.'],
+['שכנים למטה','מנועים שקטים ואין משקולות שנופלות על הרצפה.'],
+['מתחילים','המאמן על המסך מסביר כל תרגיל ובוחר משקל התחלתי.'],
+['כל המשפחה','פרופיל נפרד לכל אחד, עם תוכנית והיסטוריה משלו.'],
+['מתאמנים ותיקים','עד 100 ק״ג, מצבי עומס מתקדמים ומעקב שיאים.']];
+const specs=[['משקל','62 ק״ג'],['מידות פתוח','56×75×160 ס״מ'],['מידות מקופל','56×52×160 ס״מ'],['מסך','מגע 21.5 אינץ׳'],['התנגדות','1–100 ק״ג'],['חיבור','Wi-Fi, Bluetooth'],['חשמל','שקע רגיל 230V']];
+const faq=[
+['צריך מנוי כדי להשתמש?','לא. האימונים הבסיסיים חינמיים. מנוי אופציונלי פותח תוכניות מתקדמות.'],
+['מה ההבדל בין הערכות?','כולן כוללות את אותו מכשיר. ההבדל הוא באביזרים: ספסל, מוטות, חבל ומתאם חתירה.'],
+['כמה מקום זה תופס?','מקופל הוא תופס 0.3 מ״ר. לאימון כדאי שיהיו כ-2×2 מטר פנויים.'],
+['צריך התקנה?','לא. מביאים ומציבים, ומחברים לשקע רגיל.'],
+['איך זה עובד עם תשלומים?','עד 18 תשלומים ללא ריבית בכרטיס אשראי.']];
+const ic=(d)=>`<svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="16" fill="#ff4a1c" opacity=".14"/><path d="${d}" fill="none" stroke="#ff4a1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+$('#modeGrid').innerHTML=modes.map(m=>`<div class="card">${ic(m[2])}<h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('');
+$('#whoGrid').innerHTML=who.map(w=>`<div class="card" style="background:var(--bg)"><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
+$('#specT').innerHTML=specs.map(s=>`<tr><td>${s[0]}</td><td>${s[1]}</td></tr>`).join('');
+$('#faqL').innerHTML=faq.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}</summary><div>${f[1]}</div></details>`).join('');
+
+let sel=kits[1];
+const renderKits=()=>{
+ $('#kits').innerHTML=kits.map(k=>`<button class="kit" role="radio" aria-checked="${k===sel}" data-id="${k.id}"><span class="dot"></span><b>${k.name}${k.pop?'<span class="pop">הכי נמכר</span>':''}</b><em>${ils(k.price)}</em><small>${k.inc}</small></button>`).join('');
+ $('#p').textContent=ils(sel.price);$('#was').textContent=ils(sel.was);$('#save').textContent='חוסכים '+ils(sel.was-sel.price);$('#mo').textContent=ils(sel.price/18);};
+$('#kits').addEventListener('click',e=>{const b=e.target.closest('.kit');if(b){sel=kits.find(k=>k.id===b.dataset.id);renderKits();$('#kits').querySelector(`[data-id=${sel.id}]`).focus()}});
+renderKits();
+
+const track=$('#track'),slides=[...track.children];let cur=0;
+$('#thumbs').innerHTML=slides.map((s,i)=>`<button aria-label="תמונה ${i+1}" data-i="${i}">${s.querySelector('svg').outerHTML}</button>`).join('');
+const thumbs=[...$('#thumbs').children];
+const mark=i=>{cur=i;$('#count').textContent=`${i+1}/${slides.length}`;thumbs.forEach((t,j)=>t.setAttribute('aria-current',i===j))};
+const go=i=>{i=(i+slides.length)%slides.length;slides[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest',inline:'center'});mark(i)};
+thumbs.forEach(t=>t.addEventListener('click',()=>go(+t.dataset.i)));
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(cur+1);if(e.key==='ArrowRight')go(cur-1)});
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&en.intersectionRatio>.6)mark(slides.indexOf(en.target))}),{root:track,threshold:.6});
+slides.forEach(s=>io.observe(s));mark(0);
+
+let cart=[];
+const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2200)};
+const renderCart=()=>{
+ $('#cc').textContent=cart.length;
+ $('#lines').innerHTML=cart.length?cart.map((c,i)=>`<div class="line"><div><b>${c.name}</b><br><small style="color:var(--mute)">${c.inc}</small><br><button data-r="${i}">הסרה</button></div><b style="white-space:nowrap">${ils(c.price)}</b></div>`).join(''):'<p style="color:var(--mute)">העגלה ריקה.</p>';
+ $('#tot').textContent=ils(cart.reduce((a,c)=>a+c.price,0));};
+const open=v=>{$('#drawer').classList.toggle('open',v);$('#scrim').classList.toggle('open',v);if(!v)$('#note').style.display='none'};
+$('#add').onclick=()=>{cart.push(sel);renderCart();toast(sel.name+' נוסף לעגלה');open(true)};
+$('#lines').addEventListener('click',e=>{const r=e.target.dataset.r;if(r!==undefined){cart.splice(+r,1);renderCart()}});
+$('#openCart').onclick=()=>open(true);$('#closeCart').onclick=()=>open(false);$('#scrim').onclick=()=>open(false);
+$('#checkout').onclick=()=>{$('#note').style.display='block'};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){open(false);$('#chat').classList.remove('open')}});
+renderCart();
+
+const topics={'איזו ערכה מתאימה לי?':'אם יש לך כבר ספסל, One מספיקה. רוב הלקוחות בוחרים ב-Plus. אם חשובה לך חתירה, כדאי Pro.','כמה זמן לוקח משלוח?':'בדמו הזה: 3 עד 7 ימי עסקים, כולל הצבה.','לתאם הדגמה':'באתר האמיתי כאן תיפתח שיחת וואטסאפ עם נציג.'};
+const renderTopics=()=>{$('#topics').innerHTML=Object.keys(topics).map(t=>`<button>${t}</button>`).join('')};
+$('#topics').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&topics[b.textContent]){$('#topics').innerHTML=`<p style="color:var(--mute)">${topics[b.textContent]}</p><button id="back">חזרה</button>`;$('#back').onclick=renderTopics}});
+renderTopics();
+$('#fab').onclick=()=>$('#chat').classList.toggle('open');
+$('#ask').onclick=()=>$('#chat').classList.add('open');
+$('#news').addEventListener('submit',e=>{e.preventDefault();e.target.reset();toast('נרשמת לעדכונים (דמו)')});
+
+const end=new Date('2026-12-02T23:59:00+02:00');
+const tick=()=>{let s=Math.max(0,Math.floor((end-Date.now())/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;
+ $('#cd').textContent=`${d} ימים ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`};
+tick();setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
