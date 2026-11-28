@@ -1,7 +1,8 @@
 # גור אריה – driving school website (instructor: עודד אשרי)
 
 A Hebrew (RTL), mobile-first promotional site for a driving instructor, built with Claude.
-It's hosted for now on GitHub Pages. The name and phone number are real. The about text, prices and the hero figures are still samples.
+It's hosted for now on GitHub Pages. Details come from the school's Dapei Zahav listing: services, areas, address, hours and links.
+Photos still to add: put them in `images/` and reference them from `index.html`.
 
 ## Files
 
@@ -16,5 +17,5 @@ It's hosted for now on GitHub Pages. The name and phone number are real. The abo
 ## To customise
 
 - WhatsApp number: `PHONE` in `index.html` (international format, no `+`).
-- Name, texts, prices: the HTML and the `lessons` list in `index.html`.
+- Name and texts: the HTML. Courses: the `lessons` list in `index.html`.
 - News topics: `QUERIES` in `scripts/update_news.py`.

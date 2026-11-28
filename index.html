@@ -102,6 +102,7 @@ nav{display:flex;gap:18px;flex-wrap:wrap;margin-inline-start:auto}nav a{text-dec
 form{display:grid;gap:14px;max-width:560px}
 label{font-weight:500;display:grid;gap:6px}
 input,select{min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;font:16px Heebo}
+.info{max-width:480px;margin-top:8px}.info td{padding:8px 0;border-bottom:1px solid var(--line)}.info td:first-child{color:var(--mute);width:8em}.info td:last-child{text-align:start;white-space:normal}
 .result{display:none;background:var(--bg);border-radius:16px;padding:18px;border:2px solid var(--line)}
 .result.on{display:block}
 footer{background:var(--road);color:#b7c0cf;font-size:15px}
@@ -122,10 +123,9 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 <section class="band"><div class="wrap hero">
 <div>
 <h1>לומדים לנהוג בביטחון, ועוברים טסט בפעם הראשונה</h1>
-<p class="sub">שיעורים סבלניים על רכב אוטומטי או ידני, איסוף מהבית או מבית הספר, והכנה מסודרת לטסט הפנימי והחיצוני.</p>
+<p class="sub">עודד אשרי מלמד נהיגה כבר יותר מ-30 שנה, ברכב אוטומטי וידני. השיעורים מתקיימים ברמת גן, גבעתיים ותל אביב, ויש גם הכנה מסודרת לטסט.</p>
 <div class="ctas"><a class="btn wa" id="waHero" href="#contact">דברו איתי בוואטסאפ</a><a class="btn out" href="#theory">ללמוד תאוריה</a></div>
-<div class="facts"><div><b>15+</b>שנות הוראה</div><div><b>אוטומט וידני</b>רכב חדש עם דוושות כפולות</div><div><b>7 ימים</b>שיעורים גם בערב</div></div>
-<p class="sample">בית ספר לנהיגה גור אריה, עם המורה עודד אשרי. הנתונים למעלה לדוגמה.</p>
+<div class="facts"><div><b>30+</b>שנות ניסיון</div><div><b>4.3 ★</b><a href="https://www.d.co.il/15922860/8450/">11 דירוגים בדפי זהב</a></div><div><b>א׳–ה׳ עד 21:00</b>שיעורים גם בערב</div></div>
 </div>
 <div class="scene"><svg viewBox="0 0 600 420" role="img" aria-label="מכונית של תלמיד נהיגה בדרך לרישיון">
 <circle cx="110" cy="80" r="44" fill="#fff6c9"/><circle cx="110" cy="80" r="70" fill="#fff6c9" opacity=".35"/>
@@ -158,10 +158,9 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 </div></section>
 
 <section class="band" id="lessons" style="background:var(--panel)"><div class="wrap">
-<h2>שיעורים ומחירים</h2>
-<p class="sub">שיעור הוא 40 דקות. אפשר לשלב שיעורים כפולים לפני טסט.</p>
+<h2>מה לומדים אצלנו</h2>
+<p class="sub">רישיונות לרכב פרטי, למונית ולרכב כבד. אפשר ללמוד גם באנגלית. המחירים הוגנים, ואת המחיר המדויק לקורס שלכם תקבלו בוואטסאפ או בטלפון.</p>
 <div class="grid" id="lessonGrid"></div>
-<p class="sample">מחירים לדוגמה. יעודכנו לפי המחירון שלכם.</p>
 </div></section>
 
 <section class="band theory" id="theory"><div class="wrap cols">
@@ -185,15 +184,17 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 
 <section class="band" style="padding-top:0"><div class="wrap about">
 <div class="ava"><svg viewBox="0 0 120 120" width="80%" aria-hidden="true"><circle cx="60" cy="46" r="22" fill="#0b5bd3"/><path d="M20 108C22 82 40 72 60 72S98 82 100 108Z" fill="#0b5bd3"/></svg></div>
-<div><h2>נעים להכיר, עודד אשרי</h2><p class="sub" style="margin:0">מורה נהיגה מוסמך ומייסד בית הספר לנהיגה גור אריה. אני מאמין שתלמיד רגוע לומד מהר יותר, ולכן כל שיעור מתחיל במקום שבו אתם מרגישים בנוח ומתקדם בקצב שלכם. אחרי הטסט נשמח לראות אתכם נוהגים בביטחון, גם בכביש המהיר וגם בחניה ברוורס.</p><p class="sample">טקסט לדוגמה. אפשר להחליף בתיאור מעמוד הפייסבוק.</p></div>
+<div><h2>נעים להכיר, עודד אשרי</h2><p class="sub" style="margin:0 0 12px">מורה נהיגה ותיק ומרצה בכיר למקצועות התעבורה, עם יותר מ-30 שנות ניסיון. במשך השנים פיתחתי שיטת לימוד משלי, ואני מלמד תאוריה בקבוצות קטנות בכיתה ממוחשבת. מה שחשוב לי: מקצועיות, יחס אדיב ומחיר הוגן.</p><p class="sub" style="margin:0">אני שולח לטסט רק כשהתלמיד באמת מוכן. כך עוברים בפעם הראשונה, וממשיכים לנהוג בביטחון גם אחרי הטסט.</p></div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap cols">
-<div><h2>מתאמים שיעור ראשון</h2><p class="sub">השאירו פרטים ותקבלו הודעת וואטסאפ מוכנה לשליחה. אפשר גם להתקשר: <a href="tel:+972505279214" style="white-space:nowrap;font-weight:700">050-527-9214</a></p></div>
+<div><h2>מתאמים שיעור ראשון</h2><p class="sub">השאירו פרטים ותקבלו הודעת וואטסאפ מוכנה לשליחה. אפשר גם להתקשר: <a href="tel:+972505279214" style="white-space:nowrap;font-weight:700">050-527-9214</a></p>
+<table class="info"><tr><td>כתובת</td><td>הרוגי מלכות 20, רמת החייל, תל אביב</td></tr><tr><td>אזורי לימוד</td><td>רמת גן, גבעתיים, תל אביב</td></tr><tr><td>א׳–ה׳</td><td>7:15–21:00</td></tr><tr><td>ו׳</td><td>7:15–13:00</td></tr><tr><td>שבת</td><td>סגור, שומר שבת</td></tr></table>
+<div class="ctas" style="margin-top:18px"><a class="btn out" href="https://www.facebook.com/ddi55">פייסבוק</a><a class="btn out" href="https://www.d.co.il/15922860/8450/">ביקורות בדפי זהב</a><a class="btn out" href="http://www.lamed-oded.co.il">lamed-oded.co.il</a></div></div>
 <div>
 <form id="form">
 <label>שם<input id="fName" required autocomplete="name"></label>
-<label>אזור<input id="fArea" placeholder="למשל: רמת גן"></label>
+<label>אזור<input id="fArea" placeholder="למשל: גבעתיים"></label>
 <label>סוג רכב<select id="fGear"><option>אוטומט</option><option>ידני</option><option>עוד לא יודע/ת</option></select></label>
 <label>איפה אתם בתהליך?<select id="fStage"><option>עוד לא התחלתי</option><option>עברתי תאוריה</option><option>כבר לומד/ת ורוצה להחליף מורה</option><option>יש לי רישיון ורוצה רענון</option></select></label>
 <button class="btn" type="submit">הכנת הודעה</button>
@@ -204,10 +205,10 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 </main>
 
 <footer class="band"><div class="wrap grid">
-<div><a class="logo" href="#top" style="color:#fff"><span class="l">ל</span>גור אריה</a><p>בית ספר לנהיגה. המורה: עודד אשרי.</p></div>
+<div><a class="logo" href="#top" style="color:#fff"><span class="l">ל</span>גור אריה</a><p>בית ספר לנהיגה. המורה: עודד אשרי.<br>א׳–ה׳ 7:15–21:00 · ו׳ 7:15–13:00</p></div>
 <div><h3>באתר</h3><a href="#road">הדרך לרישיון</a><a href="#lessons">שיעורים ומחירים</a><a href="#theory">תאוריה</a><a href="#news">חדשות</a></div>
 <div><h3>מידע רשמי</h3><a href="https://www.gov.il/he/service/apply_for_new_driver_drivers_license">הוצאת רישיון נהיגה (gov.il)</a><a href="https://www.gov.il/he/departments/ministry_of_transport_and_road_safety">משרד התחבורה</a></div>
-<div><h3>צרו קשר</h3><a href="tel:+972505279214">050-527-9214</a><a href="#contact">וואטסאפ</a></div>
+<div><h3>צרו קשר</h3><a href="tel:+972505279214">050-527-9214</a><a href="#contact">וואטסאפ</a><a href="https://www.facebook.com/ddi55">פייסבוק</a><span>הרוגי מלכות 20, תל אביב</span></div>
 </div></footer>
 
 <a class="fab" id="fab" href="#contact" aria-label="וואטסאפ"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Z"/></svg></a>
@@ -233,11 +234,13 @@ flag:'<path d="M10 34V6M10 7h20l-4 7 4 7H10" fill="none" stroke="currentColor" s
 const stops=[['eye','בקשה ובדיקת ראייה','ממלאים בקשה מקוונת, מצטלמים ועושים בדיקת ראייה.'],['book','מבחן תאוריה','30 שאלות במחשב. אפשר לגשת מגיל 15 וחצי.'],['wheel','28 שיעורי נהיגה','לפחות 28 שיעורים לפני טסט. מתחילים מגיל 16 וחצי.'],['check','טסט פנימי','בדיקת מוכנות שלי לפני שמגישים לטסט.'],['flag','טסט ורישיון','כ-25 דקות עם בוחן. אחרי זה נהיגה עם מלווה.']];
 $('#stops').innerHTML=stops.map(s=>`<div class="stop"><div class="sg"><svg viewBox="0 0 40 40" aria-hidden="true">${ico[s[0]]}</svg></div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
 
-const lessons=[{n:'שיעור בודד',p:'190',u:'ל-40 דקות',d:'מתאים להתחלה, לשיעור ניסיון או להשלמה לפני טסט.'},
-{n:'חבילת 10 שיעורים',p:'1,800',u:'במקום 1,900',d:'תשלום מראש, אותו מורה ואותו רכב לאורך כל הדרך.',hot:1},
-{n:'הכנה לטסט',p:'420',u:'שיעור כפול + מסלול',d:'נוהגים על מסלולי הטסט באזור ומתרגלים את כל מה שהבוחן בודק.'},
-{n:'רענון לבעלי רישיון',p:'210',u:'ל-40 דקות',d:'לחזור לנהוג אחרי הפסקה, נהיגה בכביש מהיר או חניה במקום צפוף.'}];
-$('#lessonGrid').innerHTML=lessons.map(l=>`<div class="card${l.hot?' hot':''}">${l.hot?'<span class="pill">הכי משתלם</span>':''}<h3>${l.n}</h3><p>${l.d}</p><div class="pr">₪${l.p} <small>${l.u}</small></div></div>`).join('');
+const lessons=[{n:'רכב פרטי',t:'B · אוטומט וידני',d:'מהשיעור הראשון ועד הטסט, בקצב שלכם ועם הסברים סבלניים.',hot:1},
+{n:'רכב כבד ומונית',t:'משאית עד 12 טון, משאית, מיניבוס, מונית',d:'הכשרה לנהגים מקצועיים, כולל הכנה למבחן השליטה.'},
+{n:'שיעורי תאוריה',t:'פרטני או בקבוצה קטנה',d:'בכיתה ממוחשבת, עם המרצה עצמו, עד שעוברים את המבחן העיוני.'},
+{n:'רענון וחזרה לכביש',t:'לבעלי רישיון',d:'שיעורי רענון, חידוש רישיון אחרי פסילה והכנה למבחן המרה לעולים.'},
+{n:'פחד מנהיגה',t:'בגישה רגועה',d:'עבודה הדרגתית עם מי שחושש לנהוג, עד שהנהיגה הופכת טבעית.'},
+{n:'נגישות לכולם',t:'עולים, מבוגרים, אנשים עם מוגבלות',d:'שיעורים מותאמים, וגם שיעורים באנגלית.'}];
+$('#lessonGrid').innerHTML=lessons.map(l=>`<div class="card${l.hot?' hot':''}">${l.hot?'<span class="pill">הכי מבוקש</span>':''}<h3>${l.n}</h3><p style="flex:0;font-weight:500">${l.t}</p><p>${l.d}</p></div>`).join('');
 
 const links=[['gov','הוצאת רישיון נהיגה','השלבים הרשמיים באתר gov.il','https://www.gov.il/he/service/apply_for_new_driver_drivers_license'],
 ['?','מבחן התאוריה, שלב אחר שלב','רישום, אגרה, ערעור ותוקף, בכל זכות','https://www.kolzchut.org.il/he/%D7%9E%D7%91%D7%97%D7%9F_%D7%A0%D7%94%D7%99%D7%92%D7%94_%D7%A2%D7%99%D7%95%D7%A0%D7%99_(%D7%AA%D7%99%D7%90%D7%95%D7%A8%D7%99%D7%94)'],
