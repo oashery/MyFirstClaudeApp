@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>גור אריה | בית ספר לנהיגה</title>
 <meta name="description" content="שיעורי נהיגה, הכנה לטסט, קישורים ללימוד תאוריה וחדשות תעבורה עדכניות.">
+<link rel="icon" href="images/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -32,6 +33,7 @@ a{color:inherit}button{font:inherit;cursor:pointer}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .hd{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:10px;font:800 22px Rubik;text-decoration:none}
+.logo .lg{width:38px;height:38px;border-radius:8px;object-fit:cover}
 .logo .l{width:38px;height:38px;border-radius:8px;background:#fff;border:3px solid var(--red);color:var(--red);display:grid;place-items:center;font:800 22px Rubik}
 nav{display:flex;gap:18px;flex-wrap:wrap;margin-inline-start:auto}nav a{text-decoration:none;color:var(--mute);font-weight:500}nav a:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;border:0;background:var(--sign);color:#fff;font:700 17px Rubik;text-decoration:none;transition:background .15s}
@@ -45,8 +47,8 @@ nav{display:flex;gap:18px;flex-wrap:wrap;margin-inline-start:auto}nav a{text-dec
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:28px;color:var(--mute);font-size:15px}
 .facts b{display:block;color:var(--ink);font:800 26px Rubik}
-.scene{border-radius:28px;overflow:hidden;background:linear-gradient(#bfe0ff,#e8f4ff 60%);aspect-ratio:600/420}
-.scene svg{width:100%;height:100%;display:block}
+.scene{border-radius:28px;overflow:hidden;background:var(--panel);aspect-ratio:4/3}
+.scene img{width:100%;height:100%;object-fit:cover;object-position:35% 50%;display:block}
 .dash{animation:drive 1.2s linear infinite}
 @keyframes drive{to{stroke-dashoffset:-80}}
 .sample{font-size:13px;color:var(--mute);margin-top:12px}
@@ -96,8 +98,10 @@ nav{display:flex;gap:18px;flex-wrap:wrap;margin-inline-start:auto}nav a{text-dec
 .upd{font-size:14px;color:var(--mute)}
 /* about + contact */
 .about{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.aboutimg{width:min(340px,100%);aspect-ratio:1;object-fit:cover;object-position:30% 50%;border-radius:24px}
 .ava{width:140px;height:140px;border-radius:50%;background:var(--panel);display:grid;place-items:center}
-@media(max-width:600px){.about{grid-template-columns:minmax(0,1fr)}.ava{width:110px;height:110px}}
+@media(max-width:600px){.about{grid-template-columns:minmax(0,1fr)}.aboutimg{width:min(340px,100%);aspect-ratio:1;object-fit:cover;object-position:30% 50%;border-radius:24px}
+.aboutimg{width:100%;aspect-ratio:16/9}}
 .contact{background:var(--panel)}
 form{display:grid;gap:14px;max-width:560px}
 label{font-weight:500;display:grid;gap:6px}
@@ -114,7 +118,7 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 </head>
 <body>
 <header><div class="hd">
-<a class="logo" href="#top"><span class="l">ל</span>גור אריה</a>
+<a class="logo" href="#top"><img class="lg" src="images/logo.png" width="38" height="38" alt="">גור אריה</a>
 <nav aria-label="ראשי"><a href="#road">הדרך לרישיון</a><a href="#lessons">שיעורים</a><a href="#theory">תאוריה</a><a href="#news">חדשות</a><a href="#contact">צרו קשר</a></nav>
 <a class="btn" href="#contact">לתיאום שיעור</a>
 </div></header>
@@ -127,28 +131,7 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 <div class="ctas"><a class="btn wa" id="waHero" href="#contact">דברו איתי בוואטסאפ</a><a class="btn out" href="#theory">ללמוד תאוריה</a></div>
 <div class="facts"><div><b>30+</b>שנות ניסיון</div><div><b>4.3 ★</b><a href="https://www.d.co.il/15922860/8450/">11 דירוגים בדפי זהב</a></div><div><b>א׳–ה׳ עד 21:00</b>שיעורים גם בערב</div></div>
 </div>
-<div class="scene"><svg viewBox="0 0 600 420" role="img" aria-label="מכונית של תלמיד נהיגה בדרך לרישיון">
-<circle cx="110" cy="80" r="44" fill="#fff6c9"/><circle cx="110" cy="80" r="70" fill="#fff6c9" opacity=".35"/>
-<path d="M0 250Q120 190 240 230T480 210T600 225V300H0Z" fill="#9fd49a"/>
-<path d="M0 270Q160 230 320 262T600 250V300H0Z" fill="#7cc27a"/>
-<g fill="#4f9f5a"><circle cx="70" cy="238" r="26"/><circle cx="98" cy="246" r="20"/><circle cx="520" cy="226" r="24"/><circle cx="546" cy="236" r="18"/></g>
-<rect x="66" y="252" width="6" height="24" fill="#6b4e33"/><rect x="518" y="238" width="6" height="24" fill="#6b4e33"/>
-<rect y="292" width="600" height="128" fill="#2b3038"/>
-<rect y="292" width="600" height="6" fill="#d6d9de"/><rect y="414" width="600" height="6" fill="#d6d9de"/>
-<line class="dash" x1="0" y1="356" x2="680" y2="356" stroke="#ffd23a" stroke-width="6" stroke-dasharray="40 40"/>
-<rect x="436" y="140" width="8" height="156" fill="#8b93a1"/>
-<rect x="372" y="96" width="140" height="64" rx="10" fill="#0b5bd3" stroke="#fff" stroke-width="4"/>
-<text x="442" y="138" fill="#fff" font-family="Rubik" font-weight="800" font-size="26" text-anchor="middle">רישיון ←</text>
-<ellipse cx="250" cy="388" rx="150" ry="10" fill="#000" opacity=".35"/>
-<path d="M120 360C120 336 134 326 160 322L196 316L236 282C246 274 258 270 272 270H332C350 270 362 276 372 290L392 318L420 324C440 328 452 340 452 360V370H120Z" fill="#f4f6fa"/>
-<path d="M120 352H452V370H120Z" fill="#d9dee7"/>
-<path d="M206 316L242 286C248 281 256 278 266 278H292V316Z" fill="#9cc8f5"/><path d="M302 278H330C342 278 350 282 358 292L376 316H302Z" fill="#9cc8f5"/>
-<path d="M214 312L240 290" stroke="#fff" stroke-width="4" opacity=".7" stroke-linecap="round"/>
-<rect x="436" y="334" width="14" height="10" rx="3" fill="#ffd23a"/><rect x="122" y="334" width="10" height="10" rx="3" fill="#e0262f"/>
-<rect x="262" y="244" width="40" height="28" rx="5" fill="#fff" stroke="#e0262f" stroke-width="4"/>
-<text x="282" y="266" fill="#e0262f" font-family="Rubik" font-weight="800" font-size="20" text-anchor="middle">ל</text>
-<g><circle cx="190" cy="372" r="26" fill="#1b1e24"/><circle cx="190" cy="372" r="11" fill="#c6ccd6"/><circle cx="390" cy="372" r="26" fill="#1b1e24"/><circle cx="390" cy="372" r="11" fill="#c6ccd6"/></g>
-</svg></div>
+<div class="scene"><img src="images/car.jpg" width="1200" height="560" alt="רכב הלימוד של עודד, טויוטה קורולה קרוס, עם שלט ל׳ על הגג" fetchpriority="high"></div>
 </div></section>
 
 <section class="band" id="road" style="padding-top:0"><div class="wrap">
@@ -183,13 +166,13 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap about">
-<div class="ava"><svg viewBox="0 0 120 120" width="80%" aria-hidden="true"><circle cx="60" cy="46" r="22" fill="#0b5bd3"/><path d="M20 108C22 82 40 72 60 72S98 82 100 108Z" fill="#0b5bd3"/></svg></div>
+<img class="aboutimg" src="images/roof-sign.jpg" width="1200" height="560" alt="שלט ל׳ על גג רכב הלימוד, עם השם עודד ומספר הטלפון" loading="lazy">
 <div><h2>נעים להכיר, עודד אשרי</h2><p class="sub" style="margin:0 0 12px">מורה נהיגה ותיק ומרצה בכיר למקצועות התעבורה, עם יותר מ-30 שנות ניסיון. במשך השנים פיתחתי שיטת לימוד משלי, ואני מלמד תאוריה בקבוצות קטנות בכיתה ממוחשבת. מה שחשוב לי: מקצועיות, יחס אדיב ומחיר הוגן.</p><p class="sub" style="margin:0">אני שולח לטסט רק כשהתלמיד באמת מוכן. כך עוברים בפעם הראשונה, וממשיכים לנהוג בביטחון גם אחרי הטסט.</p></div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap cols">
 <div><h2>מתאמים שיעור ראשון</h2><p class="sub">השאירו פרטים ותקבלו הודעת וואטסאפ מוכנה לשליחה. אפשר גם להתקשר: <a href="tel:+972505279214" style="white-space:nowrap;font-weight:700">050-527-9214</a></p>
-<table class="info"><tr><td>כתובת</td><td>הרוגי מלכות 20, רמת החייל, תל אביב</td></tr><tr><td>אזורי לימוד</td><td>רמת גן, גבעתיים, תל אביב</td></tr><tr><td>א׳–ה׳</td><td>7:15–21:00</td></tr><tr><td>ו׳</td><td>7:15–13:00</td></tr><tr><td>שבת</td><td>סגור, שומר שבת</td></tr></table>
+<table class="info"><tr><td>אימייל</td><td><a href="mailto:oded410@gmail.com">oded410@gmail.com</a></td></tr><tr><td>כתובת</td><td>הרוגי מלכות 20, רמת החייל, תל אביב</td></tr><tr><td>אזורי לימוד</td><td>רמת גן, גבעתיים, תל אביב</td></tr><tr><td>א׳–ה׳</td><td>7:15–21:00</td></tr><tr><td>ו׳</td><td>7:15–13:00</td></tr><tr><td>שבת</td><td>סגור, שומר שבת</td></tr></table>
 <div class="ctas" style="margin-top:18px"><a class="btn out" href="https://www.facebook.com/ddi55">פייסבוק</a><a class="btn out" href="https://www.d.co.il/15922860/8450/">ביקורות בדפי זהב</a><a class="btn out" href="http://www.lamed-oded.co.il">lamed-oded.co.il</a></div></div>
 <div>
 <form id="form">
@@ -205,10 +188,10 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 </main>
 
 <footer class="band"><div class="wrap grid">
-<div><a class="logo" href="#top" style="color:#fff"><span class="l">ל</span>גור אריה</a><p>בית ספר לנהיגה. המורה: עודד אשרי.<br>א׳–ה׳ 7:15–21:00 · ו׳ 7:15–13:00</p></div>
+<div><a class="logo" href="#top" style="color:#fff"><img class="lg" src="images/logo.png" width="38" height="38" alt="">גור אריה</a><p>בית ספר לנהיגה. המורה: עודד אשרי.<br>א׳–ה׳ 7:15–21:00 · ו׳ 7:15–13:00</p></div>
 <div><h3>באתר</h3><a href="#road">הדרך לרישיון</a><a href="#lessons">מה לומדים</a><a href="#theory">תאוריה</a><a href="#news">חדשות</a></div>
 <div><h3>מידע רשמי</h3><a href="https://www.gov.il/he/service/apply_for_new_driver_drivers_license">הוצאת רישיון נהיגה (gov.il)</a><a href="https://www.gov.il/he/departments/ministry_of_transport_and_road_safety">משרד התחבורה</a></div>
-<div><h3>צרו קשר</h3><a href="tel:+972505279214">050-527-9214</a><a href="#contact">וואטסאפ</a><a href="https://www.facebook.com/ddi55">פייסבוק</a><span>הרוגי מלכות 20, תל אביב</span></div>
+<div><h3>צרו קשר</h3><a href="tel:+972505279214">050-527-9214</a><a href="mailto:oded410@gmail.com">oded410@gmail.com</a><a href="#contact">וואטסאפ</a><a href="https://www.facebook.com/ddi55">פייסבוק</a><span>הרוגי מלכות 20, תל אביב</span></div>
 </div></footer>
 
 <a class="fab" id="fab" href="#contact" aria-label="וואטסאפ"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Z"/></svg></a>
