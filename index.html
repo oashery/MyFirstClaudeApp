@@ -102,6 +102,7 @@ nav{display:flex;gap:18px;flex-wrap:wrap;margin-inline-start:auto}nav a{display:
 .news p{margin:0;color:var(--mute);font-size:15px}
 .news .src{margin-top:auto;font-size:14px;color:var(--mute)}
 .more{margin-top:18px}
+[hidden]{display:none!important}
 .upd{font-size:14px;color:var(--mute)}
 /* about + contact */
 .about{display:grid;grid-template-columns:minmax(0,clamp(240px,32vw,360px)) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
@@ -135,7 +136,7 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 <h1>לומדים לנהוג בביטחון, ועוברים טסט בפעם הראשונה</h1>
 <p class="sub">עודד אשרי מלמד נהיגה כבר יותר מ-30 שנה, ברכב אוטומטי וידני. השיעורים מתקיימים ברמת גן, גבעתיים ותל אביב, ויש גם הכנה מסודרת לטסט.</p>
 <div class="ctas"><a class="btn wa" id="waHero" href="#contact">דברו איתי בוואטסאפ</a><a class="btn out" href="#theory">ללמוד תאוריה</a></div>
-<div class="facts"><div><b>30+</b>שנות ניסיון</div><div><b>4.3 ★</b><a href="https://www.d.co.il/15922860/8450/">11 דירוגים בדפי זהב</a></div><div><b>א׳–ה׳ עד 21:00</b>שיעורים גם בערב</div></div>
+<div class="facts"><div><b>30+</b>שנות ניסיון</div><div><b>4.3 ★</b><a href="https://www.d.co.il/15922860/8450/" target="_blank" rel="noopener noreferrer">11 דירוגים בדפי זהב</a></div><div><b>א׳–ה׳ עד 21:00</b>שיעורים גם בערב</div></div>
 </div>
 <div class="scene"><img src="images/car.jpg" width="1200" height="560" alt="רכב הלימוד של עודד, טויוטה קורולה קרוס, עם שלט ל׳ על הגג" fetchpriority="high"></div>
 </div></section>
@@ -178,8 +179,8 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 
 <section class="band contact" id="contact"><div class="wrap cols">
 <div><h2>מתאמים שיעור ראשון</h2><p class="sub">השאירו פרטים ותקבלו הודעת וואטסאפ מוכנה לשליחה. אפשר גם להתקשר: <a href="tel:+972505279214" style="white-space:nowrap;font-weight:700">050-527-9214</a></p>
-<table class="info"><tr><td>אימייל</td><td><a href="mailto:oded410@gmail.com">oded410@gmail.com</a></td></tr><tr><td>כתובת</td><td>הרוגי מלכות 20, רמת החייל, תל אביב</td></tr><tr><td>אזורי לימוד</td><td>רמת גן, גבעתיים, תל אביב</td></tr><tr><td>א׳–ה׳</td><td>7:15–21:00</td></tr><tr><td>ו׳</td><td>7:15–13:00</td></tr><tr><td>שבת</td><td>סגור, שומר שבת</td></tr></table>
-<div class="ctas" style="margin-top:18px"><a class="btn out" href="https://www.facebook.com/ddi55">פייסבוק</a><a class="btn out" href="https://www.d.co.il/15922860/8450/">ביקורות בדפי זהב</a><a class="btn out" href="http://www.lamed-oded.co.il">lamed-oded.co.il</a></div></div>
+<table class="info"><tr><td>אימייל</td><td><a href="mailto:oded410@gmail.com">oded410@gmail.com</a></td></tr><tr><td>כתובת</td><td>אבני החושן 8, רמת גן</td></tr><tr><td>אזורי לימוד</td><td>רמת גן, גבעתיים, תל אביב</td></tr><tr><td>א׳–ה׳</td><td>7:15–21:00</td></tr><tr><td>ו׳</td><td>7:15–13:00</td></tr><tr><td>שבת</td><td>סגור, שומר שבת</td></tr></table>
+<div class="ctas" style="margin-top:18px"><a class="btn out" href="https://www.facebook.com/profile.php?id=100063983082560" target="_blank" rel="noopener noreferrer">פייסבוק</a><a class="btn out" href="https://www.d.co.il/15922860/8450/" target="_blank" rel="noopener noreferrer">ביקורות בדפי זהב</a><a class="btn out" href="http://www.lamed-oded.co.il" target="_blank" rel="noopener noreferrer">lamed-oded.co.il</a></div></div>
 <div>
 <form id="form">
 <label>שם<input id="fName" required autocomplete="name"></label>
@@ -196,8 +197,8 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 <footer class="band"><div class="wrap grid">
 <div><a class="logo" href="#top" style="color:#fff"><img class="lg" src="images/logo.png" width="38" height="38" alt="">גור אריה</a><p>בית ספר לנהיגה. המורה: עודד אשרי.<br>א׳–ה׳ 7:15–21:00 · ו׳ 7:15–13:00</p></div>
 <div><h3>באתר</h3><a href="#road">הדרך לרישיון</a><a href="#lessons">מה לומדים</a><a href="#theory">תאוריה</a><a href="#news">חדשות</a></div>
-<div><h3>מידע רשמי</h3><a href="https://www.gov.il/he/service/apply_for_new_driver_drivers_license">הוצאת רישיון נהיגה (gov.il)</a><a href="https://www.gov.il/he/departments/ministry_of_transport_and_road_safety">משרד התחבורה</a></div>
-<div><h3>צרו קשר</h3><a href="tel:+972505279214">050-527-9214</a><a href="mailto:oded410@gmail.com">oded410@gmail.com</a><a href="#contact">וואטסאפ</a><a href="https://www.facebook.com/ddi55">פייסבוק</a><span>הרוגי מלכות 20, תל אביב</span></div>
+<div><h3>מידע רשמי</h3><a href="https://www.gov.il/he/service/apply_for_new_driver_drivers_license" target="_blank" rel="noopener noreferrer">הוצאת רישיון נהיגה (gov.il)</a><a href="https://www.gov.il/he/departments/ministry_of_transport_and_road_safety" target="_blank" rel="noopener noreferrer">משרד התחבורה</a></div>
+<div><h3>צרו קשר</h3><a href="tel:+972505279214">050-527-9214</a><a href="mailto:oded410@gmail.com">oded410@gmail.com</a><a href="#contact">וואטסאפ</a><a href="https://www.facebook.com/profile.php?id=100063983082560" target="_blank" rel="noopener noreferrer">פייסבוק</a><span>אבני החושן 8, רמת גן</span></div>
 </div></footer>
 
 <a class="fab" id="fab" href="#contact" aria-label="וואטסאפ"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4Z"/></svg></a>
@@ -211,6 +212,9 @@ footer .grid{gap:28px}footer h3{color:#fff;margin-bottom:10px;font-size:17px}foo
 <script>
 {
 const $=s=>document.querySelector(s);
+/* every link that leaves this site opens in a new tab (also covers links built by the scripts below) */
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;let u;try{u=new URL(a.href,location.href)}catch{return}
+if((u.protocol==='http:'||u.protocol==='https:')&&u.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}},true);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
 const PHONE='972505279214';
