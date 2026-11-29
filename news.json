@@ -1,10 +1,194 @@
 {
-  "updated": "2026-11-28T14:00:00+02:00",
-  "items": [
-    {"pinned": true, "date": "2026-11-09", "tag": "רישיון", "title": "רישיון B יאפשר לנהוג ברכב מסחרי חשמלי עד 4.25 טון", "summary": "תיקון לתקנות התעבורה מאפשר לבעלי רישיון רגיל לנהוג ברכב מסחרי חשמלי כבד יותר, בלי רישיון C1. ההיתר חל על מי שמחזיק רישיון B שנתיים לפחות, ורק ברכבים שאושרו לכך.", "source": "פלאג מג", "url": "https://www.plugmag.co.il/new-driving-license-regulations-israel-2026/"},
-    {"pinned": true, "date": "2026-11-01", "tag": "חוקים", "title": "עוברים לנהיגת חורף: אורות דלוקים גם ביום", "summary": "מ-1 בנובמבר חובה להדליק אורות בכבישים בינעירוניים גם בשעות היום, עד סוף עונת החורף.", "source": "משרד התחבורה", "url": "https://www.gov.il/he/departments/ministry_of_transport_and_road_safety"},
-    {"pinned": true, "date": "2026-08-18", "tag": "רישיון", "title": "ביטול הטסט הפנימי ו-22 שיעורים? עדיין רק טיוטה", "summary": "משרד התחבורה הציע לבטל את חובת הטסט הפנימי ולהוריד את המינימום ל-22 שיעורים ללומדים על אוטומט. נכון לעכשיו זו הצעה, והחובה היא עדיין 28 שיעורים וטסט פנימי.", "source": "מורה נהיגה", "url": "https://more-nehiga.co.il/2026/08/18/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA-%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%9F-%D7%A0%D7%94%D7%99%D7%92%D7%94-2026/"},
-    {"pinned": true, "date": "2026-08-08", "tag": "קנסות", "title": "דוחות עד 1,500 ₪ עוברים למסלול המינהלי", "summary": "השלב השני של חוק הפרות תעבורה מינהליות נכנס לתוקף. נהג שצובר 3 הפרות בתוך 3 שנים (לא כולל חניה) ישלם כפל קנס על ההפרה הרביעית.", "source": "אייס", "url": "https://www.ice.co.il/auto/news/article/1102367"},
-    {"pinned": true, "date": "2026-04-01", "tag": "טסט", "title": "אגרות 2026: כמה עולה טסט", "summary": "אגרת הטסט לרכב פרטי היא 165 ₪, ולמורה משלמים עד 229 ₪ על העמדת הרכב למבחן. האגרות מתעדכנות כל שנה ב-1 באפריל.", "source": "כל זכות", "url": "https://www.kolzchut.org.il/he/%D7%9E%D7%91%D7%97%D7%9F_%D7%A0%D7%94%D7%99%D7%92%D7%94_%D7%9E%D7%A2%D7%A9%D7%99_(%D7%98%D7%A1%D7%98)_%D7%9C%D7%A8%D7%9B%D7%91_%D7%A4%D7%A8%D7%98%D7%99"}
-  ]
+ "updated": "2026-11-29T13:25+00:00",
+ "items": [
+  {
+   "date": "2026-11-27",
+   "tag": "קנסות",
+   "title": "קיבלתם דרישה לתשלום קנס בוואטסאפ? אל תלחצו על הקישור",
+   "summary": "",
+   "source": "PassportNews",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UaE0zNEpwYm5hN0ZocWRPNEJPQXNSeGJLeTBCQXNMQzVUc05zY0hTRjM1UVE5cHVPTjlLc1VKMEZrTkFiTmE2ZDBYT0FBbmZnN1R3?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "נהג: \"התכוונתי להציע נישואין, אתה הורס את החיים\" | הסייר: \"איך אתה יכול?\"",
+   "summary": "",
+   "source": "כיכר השבת",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81ckJURlBSQzNIRmVDNEZ4UGkwRldKWnBiZUI0VHJ6T3NDNEJHaTZoSEFJSHZxLXotcW1KU0RYWjFvUXRqOEdDVkVtMmlUZXZMYWdnaHZQTFU2cVIwSVlmMnNBNHh1RlpXMnBVWVkySmcxUi1R?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "דרס קשישה וחזר לעלות עליה - ולא יועמד לדין: הפרשייה שמזעזעת את ארה\"ב",
+   "summary": "",
+   "source": "כיכר השבת",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONzBMWVM4cnhWNFFxX29qWWI4V1ZEZy16bk82amxFUnBtMEt4cHhSRmxVUkpPUjFXNGlaTkFmVllWUTYybjF4RU5NNXZKcjVyTHNOZG9Kck1rLVFyUEg1TXZPR0ttMXNKcXdYeTREbjFXM3ZBcVV5NmRxMk5NM1RHRjBfRnZaTEp4THpv?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "״התכוונתי להציע נישואים, אתה הורס לי את החיים״",
+   "summary": "",
+   "source": "סרוגים",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQaTItVG92NzVTbXV6UzhPNExublBLZ1pPSGxsX2tPZjFFTWdLV3UyNG0tMHVJeVYxS2NmN0szd3NiYVRsWDV4YVlQRS1YV2hSNXcyV3ZCNTdOajhNc2x6OUpJYWpTUGt0UE1RYWlQLWhHX2ZDM2JnNl91Szd5dmtEdkFmNC0xYzhXTTVzYXcyeEgyUW9YMmdTNDIzUFBEc2lZN2t3aE9sbEVfU01ETmlzSm5WNWtjN01laEhHUTRzSmlyUTZkTGx5cFZZVkNaVWdPR2FMdWlGNGhfVlFENTQ1dWRhQTI3bzR5YUdlMi1tX2RXOVROMnV4LVBHWXZTV3RHSjQyOThBaXkwTzduREhjYmtIN1JOSEVrVUdUVHhoVDFjTF84Y1JlVGtLaXUyNTZTQ2J6X2RjWTZMcVZTSkxuSW00Y3hLX3dKbDln?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "נטש את הרכב וניסה לברוח: ההפתעה שחיכתה לשוטרים",
+   "summary": "",
+   "source": "אמס",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIcENpYThfTXRMSXotTzRxVmhyS1JXclRXT0pUa05RN0VUenlvaHVCVV8xOFFpSWNPTFFpZl9uMkV5X3pqVXpaa0tGXzlJQQ?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "אישה נעצרה בגין יצירת רישיון נהיגה מזויף באמצעות בינה מלאכותית כדי לקבל הלוואה לרכב.",
+   "summary": "",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3MwckEwTURlRnpFLVBaRGxfVV9XOF9ZcWp3RFJEbm0zYVQ2TTBibWdQYUVoT1FwRnllYlRQZlJzT3Z0Y3F6RUd4SWRiNUEzeTBFazBDLUZRM2FmbUZzbGJPbGV0QTBPVkZLSGtGSWJsN0ZPcVNmVVdKV2hxcnY3VlFyc2ZhTnI4UU9uM2tjMA?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "402 הרוגים מתחילת השנה: התירוצים של הנהגים שנתפסו מסכנים חיים | צפו בתיעודים",
+   "summary": "",
+   "source": "וואלה",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ha3RNTFltRURmMnphQnRIVEhNM2VRZU5mOFlpdEZzZjREb0FlYk5YZmE4UWJGUGxncTBxeVBfSVZFVDRsS2ZqanUtZGhVRnJadm8yYV9FUkk?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "עשרות דוחות במבצע בצפון ירושלים: צפו בתיעוד המרדף המטורף נגד כיוון התנועה | כל העיר",
+   "summary": "",
+   "source": "כל העיר ירושלים",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kRGdXNG1OOHNJNGtyWFVtcnB5dEswazlabV9rcjJVbGpnVTA5aFNrZDNCVDJWU2ZFdXJsNWdiNlVUd3hXbEFyeHdxalcyVXZncGs0amtUUTVfX0dj?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "המשטרה בקהילת דאק סונג מגבירה את מאמציה לבדוק ולנקות את נתוני רישיונות הנהיגה.",
+   "summary": "",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzl0Y2ZBQURlOWxLVzRjVHNDT0owdVlpdGRkNXliNXB3X2R4ZGtLLWZBQ1lYbW1FNmpjRWhiSDlaRC1WWUlpWm1LZllzNHZ2V3lMczA1X09Qb3BJMTJJVWNXZHJXR3JWR0RxODNtdzhaQlVBNFRjNzRPdkhPVmczQmdrRUJMQTFTOTctVFFIQjdnTndEdUJjSE9fdUc?oc=5"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "רישיון",
+   "title": "כביש 444: נהג שמעולם לא הוציא רישיון נמלט מהמשטרה ברגל",
+   "summary": "",
+   "source": "חדשות מבזק לייב",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJeVRzV1RUbFk0TUJ0b2laMXFXY2Z2TzM2ZUpZQmF6ZW9ZU0t2d0lKQ0ZvV29VVUs0cEtFVjgwMDAyU2RIR0xXaWpwbGJ3SnZ6TzdxaDZ1Z2I?oc=5"
+  },
+  {
+   "date": "2026-11-25",
+   "tag": "רישיון",
+   "title": "שמועת שווא על מעצר עריק: בן 16 נחקר, הרכב הושבת ל-30 יום",
+   "summary": "",
+   "source": "כיכר השבת",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUjlzQ2NwV0RNdWU2ckkySFZ2aDJuX1RGSVFRSFhrbVNseXoxdVh3eEVCMWhTTlRaY214T1BMWmN2Qm1RNzQ2TVlqN3BLdUF4cllrd0Q1RWx4Mmc0N2UyYUFTY2c0dnVSTE5qcFZ4bmhTMW05N2x1VFhjR1BERGkyTFBSNnUyNEdh?oc=5"
+  },
+  {
+   "date": "2026-11-25",
+   "tag": "רישיון",
+   "title": "ללא רישיון ובזמן פסילה: הנסיעה בנגב שהסתיימה במרדף דרמטי וירי",
+   "summary": "",
+   "source": "מעריב",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05SjZuZktmUkZnckNyZTNTMDIzSUFTWHJaMHBwb3ZxUWU0TnpNQkIxQ0x4aVRpbm1qSXVBU0xLcnY4LU5tQm1GbFNRQzhtODc4UDZCekhJMVJHdVZaUXc?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "רישיון",
+   "title": "אם מצלמה מתעדת מספר עבירות בו זמנית, כיצד ינוכו נקודות רישיון הנהיגה?",
+   "summary": "",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOck9ucl9wYkR4UUd4NVBGUTN0SlpPekxTRTFuSl8tdVBTOURMOFlCODVKV0VQV1NrU0FzQmUxaTVBOFhqUDJGNlBtVFp4WHAxMzZIeFBiX1J0TDE3OVRyVzZLZUR3NEswSGdCZzY4ZnI4Q3I5RUYxbHo0RHBRaXktajlrMHgzMGRRMkF4QWZmT0pzT0lBQzVv?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "רישיון",
+   "title": "\"להרתיע ולמנוע תאונות\": זו הסיבה להודעה התקיפה נגד החרדים?",
+   "summary": "",
+   "source": "אמס",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OV3VQVWdnTnY0ZDdfXy05VHlFV2tXODdiZTYtVTZsdEF1T3ZSWU81U1dqdFlTNHVwOVhHSHJSRlJuci0tYURfSXQzd3c4dw?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "קנסות",
+   "title": "מערך הסייבר מזהיר מהודעות מזויפות של משטרת ישראל על תשלום דוחות תנועה",
+   "summary": "",
+   "source": "אמס",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwMktIVkRnZXhGTXZkSDB6dERCa1VNSnRWS1E3NV9jeHlhcW9nS1I0eFN0SGZYRE9STkF6NU9ndk9vZzI0bVRKS01fTXpEdw?oc=5"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "קנסות",
+   "title": "573 מיליון שקל מדוחות חניה ונת\"צ נכנסו לקופת עיריית תל אביב",
+   "summary": "",
+   "source": "ביזפורטל",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hTEg5Y1hZWnFWODVHd19oblZZWDhtQ1BXSmhNcC1FRHNKTnBBYVZXUThlbDF2NW5tRDZvSW16dWxmNEJJczU2dl9kM3BvM1AyUWJyUnc4VmVrMkNOYktyRFVacw?oc=5"
+  },
+  {
+   "date": "2026-11-23",
+   "tag": "רישיון",
+   "title": "\"חצה כל גבול\": כשהשוטר תפס צעירים חרדים בעבירת תנועה חמורה",
+   "summary": "",
+   "source": "כיכר השבת",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUEtzQXpkc3o0SUh3S2dGcU9wNTY5YU5zZlRFVW5GRDhEMUdKZlFDal9TeTNMWXRyMUpsQ05lNThCUHpCb0M5YlVMVGFWenFGRU5QYVlGbEwyM0loelJrbkJ1d3ZDaUJYTVJPbTE2MFI5NHh3Y015R09TLVBiLU9qYTh2Ym1qdk9T?oc=5"
+  },
+  {
+   "date": "2026-11-23",
+   "tag": "רישיון",
+   "title": "קטין חרדי מבית שמש נתפס נוהג ללא רישיון במהירות גבוהה",
+   "summary": "",
+   "source": "בחדרי חרדים",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMYnRHbmU0cko5Q0Z2X3FkdmZPWXpoNG9kdE4xRmhWVVNGbWNoRS1wdWR4SkF6VGZ1TGFzWnVVQkU2Yk5NQUJ1UFdqSQ?oc=5"
+  },
+  {
+   "pinned": true,
+   "date": "2026-11-09",
+   "tag": "רישיון",
+   "title": "רישיון B יאפשר לנהוג ברכב מסחרי חשמלי עד 4.25 טון",
+   "summary": "תיקון לתקנות התעבורה מאפשר לבעלי רישיון רגיל לנהוג ברכב מסחרי חשמלי כבד יותר, בלי רישיון C1. ההיתר חל על מי שמחזיק רישיון B שנתיים לפחות, ורק ברכבים שאושרו לכך.",
+   "source": "פלאג מג",
+   "url": "https://www.plugmag.co.il/new-driving-license-regulations-israel-2026/"
+  },
+  {
+   "pinned": true,
+   "date": "2026-11-01",
+   "tag": "חוקים",
+   "title": "עוברים לנהיגת חורף: אורות דלוקים גם ביום",
+   "summary": "מ-1 בנובמבר חובה להדליק אורות בכבישים בינעירוניים גם בשעות היום, עד סוף עונת החורף.",
+   "source": "משרד התחבורה",
+   "url": "https://www.gov.il/he/departments/ministry_of_transport_and_road_safety"
+  },
+  {
+   "pinned": true,
+   "date": "2026-08-18",
+   "tag": "רישיון",
+   "title": "ביטול הטסט הפנימי ו-22 שיעורים? עדיין רק טיוטה",
+   "summary": "משרד התחבורה הציע לבטל את חובת הטסט הפנימי ולהוריד את המינימום ל-22 שיעורים ללומדים על אוטומט. נכון לעכשיו זו הצעה, והחובה היא עדיין 28 שיעורים וטסט פנימי.",
+   "source": "מורה נהיגה",
+   "url": "https://more-nehiga.co.il/2026/08/18/%D7%A9%D7%90%D7%9C%D7%95%D7%AA-%D7%A0%D7%A4%D7%95%D7%A6%D7%95%D7%AA-%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%9F-%D7%A0%D7%94%D7%99%D7%92%D7%94-2026/"
+  },
+  {
+   "pinned": true,
+   "date": "2026-08-08",
+   "tag": "קנסות",
+   "title": "דוחות עד 1,500 ₪ עוברים למסלול המינהלי",
+   "summary": "השלב השני של חוק הפרות תעבורה מינהליות נכנס לתוקף. נהג שצובר 3 הפרות בתוך 3 שנים (לא כולל חניה) ישלם כפל קנס על ההפרה הרביעית.",
+   "source": "אייס",
+   "url": "https://www.ice.co.il/auto/news/article/1102367"
+  },
+  {
+   "pinned": true,
+   "date": "2026-04-01",
+   "tag": "טסט",
+   "title": "אגרות 2026: כמה עולה טסט",
+   "summary": "אגרת הטסט לרכב פרטי היא 165 ₪, ולמורה משלמים עד 229 ₪ על העמדת הרכב למבחן. האגרות מתעדכנות כל שנה ב-1 באפריל.",
+   "source": "כל זכות",
+   "url": "https://www.kolzchut.org.il/he/%D7%9E%D7%91%D7%97%D7%9F_%D7%A0%D7%94%D7%99%D7%92%D7%94_%D7%9E%D7%A2%D7%A9%D7%99_(%D7%98%D7%A1%D7%98)_%D7%9C%D7%A8%D7%9B%D7%91_%D7%A4%D7%A8%D7%98%D7%99"
+  }
+ ]
 }
